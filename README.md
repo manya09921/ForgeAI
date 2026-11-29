@@ -1,4 +1,4 @@
-# ForgeAI — Autonomous AI Agent Factory
+﻿# ForgeAI â€” Autonomous AI Agent Factory
 
 ForgeAI transforms a natural-language project brief and a collection of source documents into a configurable, grounded, tested and self-optimizing question-answering agent.
 
@@ -78,27 +78,27 @@ Project Brief + Source Documents
 
 ```text
 ForgeAI/
-├── forge.py
-├── resume_build.py
-├── contradictions.py
-├── app.py
-├── regression_test.py
-├── prepare_holdout.py
-├── audit_solar_evals.py
-├── requirements.txt
-├── .env.example
-├── .gitignore
-├── README.md
-├── prompts/
-├── tests/
-├── regression/
-├── demo_data/
-│   ├── solar/
-│   ├── airline/
-│   ├── university/
-│   ├── commerce/
-│   └── SYNTHESIS.md
-└── artifacts/
+â”œâ”€â”€ forge.py
+â”œâ”€â”€ resume_build.py
+â”œâ”€â”€ contradictions.py
+â”œâ”€â”€ app.py
+â”œâ”€â”€ regression_test.py
+â”œâ”€â”€ prepare_holdout.py
+â”œâ”€â”€ audit_solar_evals.py
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ .env.example
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ README.md
+â”œâ”€â”€ prompts/
+â”œâ”€â”€ tests/
+â”œâ”€â”€ regression/
+â”œâ”€â”€ demo_data/
+â”‚   â”œâ”€â”€ solar/
+â”‚   â”œâ”€â”€ airline/
+â”‚   â”œâ”€â”€ university/
+â”‚   â”œâ”€â”€ commerce/
+â”‚   â””â”€â”€ SYNTHESIS.md
+â””â”€â”€ artifacts/
 ```
 
 ## Installation
@@ -373,7 +373,7 @@ The repository includes two completed demonstration runs across distinct domains
 
 The Airline demonstration successfully completed requirements generation, groundability analysis, agent configuration and source indexing.
 
-17 of 20 evaluation cases were generated and validated before the free-tier API daily token quota was exhausted.
+19 of 20 evaluation cases were generated and validated before the free-tier API daily token quota was exhausted.
 
 The remaining evaluation and optimization stages are pending. No unverified performance results are reported.
 
@@ -410,4 +410,5 @@ The catalogue uses the product name "Ultra 550", whereas the user query containe
 - End-to-end answer verification was blocked by the provider's daily API quota.
 
 This improvement is domain-independent and does not rely on hardcoded product names. Historical evaluation scores remain unchanged because they were recorded before this modification.
+
 
