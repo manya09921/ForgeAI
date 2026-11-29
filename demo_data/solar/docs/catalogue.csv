@@ -1,0 +1,6 @@
+﻿product_id,model,power_watts,efficiency_percent,price_inr,technology,product_warranty_years,performance_warranty_years
+SG001,SunGrid Eco 330,330,18.5,8500,Polycrystalline,10,25
+SG002,SunGrid Prime 450,450,21.2,12500,Monocrystalline,12,25
+SG003,SunGrid Ultra 550,550,22.1,16000,Monocrystalline,15,30
+SG004,SunGrid Bifacial 600,600,23.0,19500,Bifacial,15,30
+SG005,SunGrid Compact 200,200,19.5,6200,Monocrystalline,10,20

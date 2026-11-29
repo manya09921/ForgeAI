@@ -1,0 +1,32 @@
+﻿SUNGRID ENERGY - ENERGY ESTIMATION GUIDE
+
+System capacity:
+System capacity in kW = Number of panels multiplied by panel wattage divided by 1000.
+
+Daily energy generation:
+Daily energy in kWh = System capacity in kW multiplied by peak sunlight hours multiplied by performance ratio.
+
+The default performance ratio for preliminary estimates is 0.80.
+
+Monthly energy generation:
+Monthly energy in kWh = Daily energy generation multiplied by 30.
+
+Annual energy generation:
+Annual energy in kWh = Daily energy generation multiplied by 365.
+
+Estimated monthly electricity savings:
+Monthly savings = Monthly energy generation multiplied by electricity tariff per kWh.
+
+Estimated annual savings:
+Annual savings = Annual energy generation multiplied by electricity tariff per kWh.
+
+Estimated simple payback period:
+Payback in years = Total upfront investment divided by estimated annual savings.
+
+These savings calculations assume all generated electricity offsets electricity purchased at the stated tariff.
+
+Customers must provide their electricity tariff and peak sunlight hours for personalized savings estimates.
+
+Energy generation depends on weather, shading, panel orientation, temperature and equipment condition.
+
+All calculations are estimates and are not guaranteed outcomes.

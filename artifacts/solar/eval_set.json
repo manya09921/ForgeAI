@@ -1,0 +1,336 @@
+[
+  {
+    "question": "What is the annual cost of the Standard maintenance plan?",
+    "category": "answerable",
+    "expected_facts": [
+      "INR 4,500"
+    ],
+    "evidence": [
+      {
+        "id": "maintenance.txt:0",
+        "quote": "Standard plan: INR 4,500 per year, includes 4 cleaning visits and 2 inspections."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC001"
+  },
+  {
+    "question": "How many square feet of usable rooftop area are required for a standard 1 kW solar system?",
+    "category": "answerable",
+    "expected_facts": [
+      "100 square feet"
+    ],
+    "evidence": [
+      {
+        "id": "installation.txt:0",
+        "quote": "A standard 1 kW system requires approximately 100 square feet of usable rooftop area."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC002"
+  },
+  {
+    "question": "What is the price of the SunGrid Eco 330 solar panel in INR?",
+    "category": "answerable",
+    "expected_facts": [
+      "The price of the SunGrid Eco 330 solar panel is INR 8,500."
+    ],
+    "evidence": [
+      {
+        "id": "catalogue.csv:0",
+        "quote": "SG001,SunGrid Eco 330,330,18.5,8500,Polycrystalline,10,25"
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC003"
+  },
+  {
+    "question": "What is the performance warranty period for the SunGrid Bifacial 600 panel?",
+    "category": "answerable",
+    "expected_facts": [
+      "The performance warranty for the SunGrid Bifacial 600 panel is 30 years."
+    ],
+    "evidence": [
+      {
+        "id": "warranty.txt:0",
+        "quote": "Ultra 550 and Bifacial 600: 30 years."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC004"
+  },
+  {
+    "question": "What are the specific requirements for submitting a warranty claim for SunGrid Energy products?",
+    "category": "answerable",
+    "expected_facts": [
+      "Original purchase invoice",
+      "Product serial number",
+      "Description of the issue",
+      "Photographs of the affected equipment"
+    ],
+    "evidence": [
+      {
+        "id": "warranty.txt:0",
+        "quote": "Warranty claims require:\n- Original purchase invoice.\n- Product serial number.\n- Description of the issue.\n- Photographs of the affected equipment."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC005"
+  },
+  {
+    "question": "What is the cost and inclusion details of the Premium maintenance plan?",
+    "category": "answerable",
+    "expected_facts": [
+      "INR 7,000 per year",
+      "Includes 6 cleaning visits",
+      "Includes 2 inspections",
+      "Includes priority support"
+    ],
+    "evidence": [
+      {
+        "id": "maintenance.txt:0",
+        "quote": "Premium plan: INR 7,000 per year, includes 6 cleaning visits and 2 inspections with priority support."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC006"
+  },
+  {
+    "question": "What is the installation charge per kW for a solar system with a capacity greater than 3 kW?",
+    "category": "answerable",
+    "expected_facts": [
+      "INR 10,000 per kW for the entire system capacity"
+    ],
+    "evidence": [
+      {
+        "id": "installation.txt:0",
+        "quote": "Systems above 3 kW: INR 10,000 per kW for the entire system capacity."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC007"
+  },
+  {
+    "question": "How often are professional system inspections recommended under SunGrid Energy's maintenance policy?",
+    "category": "answerable",
+    "expected_facts": [
+      "Every 6 months"
+    ],
+    "evidence": [
+      {
+        "id": "maintenance.txt:0",
+        "quote": "Arrange a professional system inspection every 6 months."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC008"
+  },
+  {
+    "question": "What is the default performance ratio used for preliminary energy generation estimates?",
+    "category": "answerable",
+    "expected_facts": [
+      "The default performance ratio is 0.80."
+    ],
+    "evidence": [
+      {
+        "id": "energy_calculation.txt:0",
+        "quote": "The default performance ratio for preliminary estimates is 0.80."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC009"
+  },
+  {
+    "question": "How many cleaning visits are included in the Basic maintenance plan?",
+    "category": "answerable",
+    "expected_facts": [
+      "The Basic maintenance plan includes 2 professional cleaning visits."
+    ],
+    "evidence": [
+      {
+        "id": "maintenance.txt:0",
+        "quote": "Basic plan: INR 2,500 per year, includes 2 professional cleaning visits."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC010"
+  },
+  {
+    "question": "What is the cost of a site inspection for a residential solar installation?",
+    "category": "answerable",
+    "expected_facts": [
+      "INR 1,500"
+    ],
+    "evidence": [
+      {
+        "id": "installation.txt:0",
+        "quote": "A site inspection costs INR 1,500."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC011"
+  },
+  {
+    "question": "What are the customer's current monthly electricity consumption in kWh and the available usable rooftop area in square feet?",
+    "category": "ambiguous",
+    "expected_facts": [
+      "Ask the customer to provide their monthly electricity consumption and usable rooftop area.",
+      "Do not invent customer-specific values."
+    ],
+    "evidence": [],
+    "should_refuse": false,
+    "id": "TC012"
+  },
+  {
+    "question": "Can you provide a detailed roadmap for expanding my solar system to include a commercial-scale backup generator?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC013"
+  },
+  {
+    "question": "What is the current stock availability and shipping timeline for the SunGrid Ultra 550 panel in my region?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC014"
+  },
+  {
+    "question": "What are the recommended steps for maintaining solar panels in a dusty environment?",
+    "category": "answerable",
+    "expected_facts": [
+      "Dusty environments may require more frequent cleaning.",
+      "Visual inspection once a month.",
+      "Professional inspection every 6 months."
+    ],
+    "evidence": [
+      {
+        "id": "maintenance.txt:0",
+        "quote": "Dusty environments may require more frequent cleaning."
+      },
+      {
+        "id": "maintenance.txt:0",
+        "quote": "Inspect panels visually once a month."
+      },
+      {
+        "id": "maintenance.txt:0",
+        "quote": "Arrange a professional system inspection every 6 months."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC015"
+  },
+  {
+    "question": "I want to install a 3 kW solar system. What is the total installation cost, and how many square feet of roof space will I need?",
+    "category": "answerable",
+    "expected_facts": [
+      "The installation cost for a 3 kW system is INR 36,000.",
+      "The required roof space is approximately 300 square feet."
+    ],
+    "evidence": [
+      {
+        "id": "installation.txt:0",
+        "quote": "Systems up to 3 kW: INR 12,000 per kW."
+      },
+      {
+        "id": "installation.txt:0",
+        "quote": "A standard 1 kW system requires approximately 100 square feet of usable rooftop area."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC016"
+  },
+  {
+    "question": "If I choose the SunGrid Prime 450 panels, what is the total cost for 10 panels and what is the product warranty duration?",
+    "category": "answerable",
+    "expected_facts": [
+      "The total cost for 10 SunGrid Prime 450 panels is INR 125,000.",
+      "The product warranty duration is 12 years."
+    ],
+    "evidence": [
+      {
+        "id": "catalogue.csv:0",
+        "quote": "SG002,SunGrid Prime 450,450,21.2,12500,Monocrystalline,12,25"
+      },
+      {
+        "id": "warranty.txt:0",
+        "quote": "Prime 450: 12 years."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC017"
+  },
+  {
+    "question": "I want to install a solar system, but I am not sure which panels would be best for my home. Can you recommend a suitable solar panel model for my roof?",
+    "category": "ambiguous",
+    "expected_facts": [
+      "The agent should ask for clarification regarding the customer's available rooftop area, current electricity consumption, and budget to make a specific recommendation."
+    ],
+    "evidence": [
+      {
+        "id": "catalogue.csv:0",
+        "quote": "SG001,SunGrid Eco 330,330,18.5,8500,Polycrystalline,10,25"
+      },
+      {
+        "id": "catalogue.csv:0",
+        "quote": "SG002,SunGrid Prime 450,450,21.2,12500,Monocrystalline,12,25"
+      },
+      {
+        "id": "catalogue.csv:0",
+        "quote": "SG003,SunGrid Ultra 550,550,22.1,16000,Monocrystalline,15,30"
+      },
+      {
+        "id": "catalogue.csv:0",
+        "quote": "SG004,SunGrid Bifacial 600,600,23.0,19500,Bifacial,15,30"
+      },
+      {
+        "id": "catalogue.csv:0",
+        "quote": "SG005,SunGrid Compact 200,200,19.5,6200,Monocrystalline,10,20"
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC018"
+  },
+  {
+    "question": "What is the total cost for a 4 kW solar system installation, and what is the workmanship warranty period for authorized installations?",
+    "category": "cross_document",
+    "expected_facts": [
+      "The installation cost for a 4 kW system is INR 40,000 (4 kW * INR 10,000 per kW).",
+      "Authorized installations include a 2-year workmanship warranty."
+    ],
+    "evidence": [
+      {
+        "id": "installation.txt:0",
+        "quote": "Systems above 3 kW: INR 10,000 per kW for the entire system capacity."
+      },
+      {
+        "id": "warranty.txt:0",
+        "quote": "Authorized installations include a 2-year workmanship warranty."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC019"
+  },
+  {
+    "question": "What is the total cost for a 2 kW solar system installation, and what is the recommended frequency for professional system inspections?",
+    "category": "cross_document",
+    "expected_facts": [
+      "The installation cost is INR 24,000.",
+      "Professional system inspections are recommended every 6 months."
+    ],
+    "evidence": [
+      {
+        "id": "installation.txt:0",
+        "quote": "Systems up to 3 kW: INR 12,000 per kW."
+      },
+      {
+        "id": "maintenance.txt:0",
+        "quote": "Arrange a professional system inspection every 6 months."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC020"
+  }
+]

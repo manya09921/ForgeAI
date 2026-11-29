@@ -1,0 +1,4 @@
+﻿fare_id,fare_class,cabin_baggage_kg,checked_baggage_kg,domestic_cancellation_inr,international_cancellation_inr,domestic_rescheduling_inr,international_rescheduling_inr,seat_selection_inr
+AV001,Economy Lite,7,15,3000,6000,2000,4000,350
+AV002,Economy Flex,7,25,1500,3500,500,1500,0
+AV003,Business,12,35,1000,2000,0,0,0

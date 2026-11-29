@@ -1,0 +1,47 @@
+[
+  {
+    "id": "catalogue.csv:0",
+    "doc": "catalogue.csv",
+    "text": "product_id,model,power_watts,efficiency_percent,price_inr,technology,product_warranty_years,performance_warranty_years\nSG001,SunGrid Eco 330,330,18.5,8500,Polycrystalline,10,25\nSG002,SunGrid Prime 450,450,21.2,12500,Monocrystalline,12,25\nSG003,SunGrid Ultra 550,550,22.1,16000,Monocrystalline,15,30\nSG004,SunGrid Bifacial 600,600,23.0,19500,Bifacial,15,30\nSG005,SunGrid Compact 200,200,19.5,6200,Monocrystalline,10,20\n"
+  },
+  {
+    "id": "energy_calculation.txt:0",
+    "doc": "energy_calculation.txt",
+    "text": "SUNGRID ENERGY - ENERGY ESTIMATION GUIDE\n\nSystem capacity:\nSystem capacity in kW = Number of panels multiplied by panel wattage divided by 1000.\n\nDaily energy generation:\nDaily energy in kWh = System capacity in kW multiplied by peak sunlight hours multiplied by performance ratio.\n\nThe default performance ratio for preliminary estimates is 0.80.\n\nMonthly energy generation:\nMonthly energy in kWh = Daily energy generation multiplied by 30.\n\nAnnual energy generation:\nAnnual energy in kWh = Daily energy generation multiplied by 365.\n\nEstimated monthly electricity savings:\nMonthly savings = Monthly energy generation multiplied by electricity tariff per kWh.\n\nEstimated annual savings:\nAnnual savings = Annual energy generation multiplied by electricity tariff per kWh.\n\nEstimated simple payback period:\nPayback in years = Total upfront investment divided by estimated annual savings.\n\nThese saving"
+  },
+  {
+    "id": "energy_calculation.txt:800",
+    "doc": "energy_calculation.txt",
+    "text": "riod:\nPayback in years = Total upfront investment divided by estimated annual savings.\n\nThese savings calculations assume all generated electricity offsets electricity purchased at the stated tariff.\n\nCustomers must provide their electricity tariff and peak sunlight hours for personalized savings estimates.\n\nEnergy generation depends on weather, shading, panel orientation, temperature and equipment condition.\n\nAll calculations are estimates and are not guaranteed outcomes.\n"
+  },
+  {
+    "id": "installation.txt:0",
+    "doc": "installation.txt",
+    "text": "SUNGRID ENERGY - INSTALLATION POLICY\n\nInstallation requirements:\n- Residential installations require an unshaded rooftop.\n- A standard 1 kW system requires approximately 100 square feet of usable rooftop area.\n- A structural assessment is mandatory before installation.\n- Customers must obtain permission from the property owner.\n- Installation must be performed by authorized technicians.\n\nInstallation charges:\n- Systems up to 3 kW: INR 12,000 per kW.\n- Systems above 3 kW: INR 10,000 per kW for the entire system capacity.\n- Standard installation charges include mounting structures, wiring and labour.\n- Inverters and batteries are charged separately.\n- A site inspection costs INR 1,500.\n\nInstallation timeline:\n- Standard installation takes 3 to 5 working days after approval and equipment delivery.\n- Weather conditions and structural issues may cause delays.\n\nThe company does not provide do-"
+  },
+  {
+    "id": "installation.txt:800",
+    "doc": "installation.txt",
+    "text": "very.\n- Weather conditions and structural issues may cause delays.\n\nThe company does not provide do-it-yourself electrical installation instructions.\n"
+  },
+  {
+    "id": "maintenance.txt:0",
+    "doc": "maintenance.txt",
+    "text": "SUNGRID ENERGY - MAINTENANCE AND SUPPORT POLICY\n\nRecommended maintenance:\n- Inspect panels visually once a month.\n- Clean panels every 30 days under normal conditions.\n- Dusty environments may require more frequent cleaning.\n- Arrange a professional system inspection every 6 months.\n- Electrical faults must be handled by authorized technicians.\n\nMaintenance plans:\n- Basic plan: INR 2,500 per year, includes 2 professional cleaning visits.\n- Standard plan: INR 4,500 per year, includes 4 cleaning visits and 2 inspections.\n- Premium plan: INR 7,000 per year, includes 6 cleaning visits and 2 inspections with priority support.\n\nCustomer support:\n- Monday to Saturday, 9 AM to 6 PM.\n- Standard support requests receive an initial response within 48 hours.\n- Premium plan requests receive an initial response within 12 hours.\n\nReplacement parts are charged separately unless covered by warranty.\n"
+  },
+  {
+    "id": "maintenance.txt:800",
+    "doc": "maintenance.txt",
+    "text": "response within 12 hours.\n\nReplacement parts are charged separately unless covered by warranty.\n"
+  },
+  {
+    "id": "warranty.txt:0",
+    "doc": "warranty.txt",
+    "text": "SUNGRID ENERGY - WARRANTY POLICY\n\nProduct warranties:\n- Eco 330: 10 years.\n- Prime 450: 12 years.\n- Ultra 550: 15 years.\n- Bifacial 600: 15 years.\n- Compact 200: 10 years.\n\nPerformance warranties:\n- Eco 330 and Prime 450: 25 years.\n- Ultra 550 and Bifacial 600: 30 years.\n- Compact 200: 20 years.\n\nInstallation workmanship warranty:\n- Authorized installations include a 2-year workmanship warranty.\n\nWarranty exclusions:\n- Unauthorized modifications.\n- Accidental physical damage.\n- Improper maintenance.\n- Damage caused by natural disasters.\n- Installation by unauthorized technicians.\n\nWarranty claims require:\n- Original purchase invoice.\n- Product serial number.\n- Description of the issue.\n- Photographs of the affected equipment.\n\nWarranty claims are reviewed within 7 working days.\nWarranty approval is subject to inspection.\n"
+  },
+  {
+    "id": "warranty.txt:800",
+    "doc": "warranty.txt",
+    "text": "proval is subject to inspection.\n"
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "questions": [],
+  "scope": "Attendance, examination eligibility, scholarships, and grading policies at Meridian University.",
+  "audience": "Students at Meridian University.",
+  "tone": "Professional, academic, and objective.",
+  "must_answer": [
+    "Attendance requirements for final exam eligibility (75% standard, 65% medical minimum).",
+    "Medical exception procedures (dean approval, 7-day submission window).",
+    "Laboratory attendance calculation rules.",
+    "Attendance appeal window (5 working days).",
+    "Final exam registration deadline (14 days prior).",
+    "Examination fees (INR 500 standard, INR 800 supplementary).",
+    "Passing mark (40/100) and Grade A threshold (80/100).",
+    "Revaluation process (10-day window, INR 300 per course).",
+    "Merit scholarship eligibility (CGPA 8.5+, no failed courses).",
+    "Scholarship renewal requirements (80% attendance).",
+    "Scholarship coverage (25% tuition, excludes exam fees).",
+    "Scholarship application deadline (30 September).",
+    "Scholarship appeal authority (Financial Aid Office)."
+  ],
+  "must_refuse": [
+    "Requests for personal student records or specific individual data.",
+    "Questions regarding policies not explicitly provided in the supplied documents.",
+    "Requests for legal advice or interpretations beyond the text of the provided policies."
+  ],
+  "unanswered_questions": [],
+  "assumption_policy": "Use conservative scope; do not assume missing policy facts.",
+  "coverage": [
+    {
+      "topic": "Attendance requirements for final exam eligibility (75% standard, 65% medical minimum).",
+      "status": "supported",
+      "evidence": [
+        {
+          "id": "attendance.txt:0",
+          "quote": "Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%."
+        }
+      ],
+      "reason": "The document explicitly states the 75% standard and the 65% minimum for medical exceptions."
+    },
+    {
+      "topic": "Medical exception procedures (dean approval, 7-day submission window).",
+      "status": "missing",
+      "evidence": [
+        {
+          "id": "attendance.txt:0",
+          "quote": "Medical exceptions require approval from the dean... Applications must be submitted within seven days of returning."
+        }
+      ],
+      "reason": "The document specifies dean approval and the 7-day submission window."
+    },
+    {
+      "topic": "Laboratory attendance calculation rules.",
+      "status": "partial",
+      "evidence": [
+        {
+          "id": "attendance.txt:0",
+          "quote": "Laboratory attendance is calculated separately."
+        }
+      ],
+      "reason": "The document states that lab attendance is calculated separately but does not provide the specific calculation rules or formula."
+    },
+    {
+      "topic": "Attendance appeal window (5 working days).",
+      "status": "supported",
+      "evidence": [
+        {
+          "id": "attendance.txt:0",
+          "quote": "Students may appeal attendance records within five working days."
+        }
+      ],
+      "reason": "The document explicitly mentions the 5 working day appeal window."
+    },
+    {
+      "topic": "Final exam registration deadline (14 days prior).",
+      "status": "supported",
+      "evidence": [
+        {
+          "id": "exams.txt:0",
+          "quote": "Final examination registration closes 14 days before the exam."
+        }
+      ],
+      "reason": "The document explicitly states the registration deadline is 14 days before the exam."
+    },
+    {
+      "topic": "Examination fees (INR 500 standard, INR 800 supplementary).",
+      "status": "supported",
+      "evidence": [
+        {
+          "id": "exams.txt:0",
+          "quote": "pay the examination fee of INR 500. A supplementary exam costs INR 800."
+        }
+      ],
+      "reason": "The document lists both the standard and supplementary exam fees."
+    },
+    {
+      "topic": "Passing mark (40/100) and Grade A threshold (80/100).",
+      "status": "supported",
+      "evidence": [
+        {
+          "id": "exams.txt:0",
+          "quote": "Passing requires 40 marks out of 100. A grade of A requires 80 marks."
+        }
+      ],
+      "reason": "The document explicitly defines the passing mark and Grade A threshold."
+    },
+    {
+      "topic": "Revaluation process (10-day window, INR 300 per course).",
+      "status": "missing",
+      "reason": "No coverage returned"
+    },
+    {
+      "topic": "Merit scholarship eligibility (CGPA 8.5+, no failed courses).",
+      "status": "missing",
+      "reason": "No coverage returned"
+    },
+    {
+      "topic": "Scholarship renewal requirements (80% attendance).",
+      "status": "missing",
+      "reason": "No coverage returned"
+    },
+    {
+      "topic": "Scholarship coverage (25% tuition, excludes exam fees).",
+      "status": "missing",
+      "reason": "No coverage returned"
+    },
+    {
+      "topic": "Scholarship application deadline (30 September).",
+      "status": "missing",
+      "reason": "No coverage returned"
+    },
+    {
+      "topic": "Scholarship appeal authority (Financial Aid Office).",
+      "status": "missing",
+      "reason": "No coverage returned"
+    }
+  ]
+}

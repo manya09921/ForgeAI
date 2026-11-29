@@ -1,0 +1,182 @@
+[
+  {
+    "id": "AIR-H01",
+    "category": "answerable",
+    "question": "What is the checked baggage allowance for an Economy Flex passenger?",
+    "expected_facts": [
+      "25 kg"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "baggage.txt:0",
+        "quote": "Economy Flex: 25 kg."
+      }
+    ]
+  },
+  {
+    "id": "AIR-H02",
+    "category": "calculation",
+    "question": "How much will two Economy Lite passengers pay to cancel their domestic tickets 48 hours before departure?",
+    "expected_facts": [
+      "3000 INR per passenger",
+      "6000 INR total"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Economy Lite: INR 3,000 per passenger."
+      },
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Standard cancellation charges apply when tickets are cancelled at least 24 hours before departure."
+      }
+    ]
+  },
+  {
+    "id": "AIR-H03",
+    "category": "calculation",
+    "question": "How much will I pay for 3 kg of excess checked baggage on an international flight?",
+    "expected_facts": [
+      "1200 INR per kg",
+      "3600 INR total"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "baggage.txt:0",
+        "quote": "International flights: INR 1,200 per additional kg."
+      }
+    ]
+  },
+  {
+    "id": "AIR-H04",
+    "category": "answerable",
+    "question": "When does online check-in open and close for international flights?",
+    "expected_facts": [
+      "Opens 24 hours before departure",
+      "Closes 2 hours before departure"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "checkin.txt:0",
+        "quote": "International flights: Opens 24 hours before departure."
+      },
+      {
+        "id": "checkin.txt:0",
+        "quote": "Online check-in closes 2 hours before departure."
+      }
+    ]
+  },
+  {
+    "id": "AIR-H05",
+    "category": "cross_document",
+    "question": "What is the Business class checked baggage allowance and domestic cancellation charge when cancelling 48 hours before departure?",
+    "expected_facts": [
+      "35 kg",
+      "1000 INR per passenger"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "baggage.txt:0",
+        "quote": "Business: 35 kg."
+      },
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Business: INR 1,000 per passenger."
+      },
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Standard cancellation charges apply when tickets are cancelled at least 24 hours before departure."
+      }
+    ]
+  },
+  {
+    "id": "AIR-H06",
+    "category": "cross_document",
+    "question": "What is the domestic rescheduling fee and meal entitlement for an Economy Flex passenger?",
+    "expected_facts": [
+      "500 INR per passenger plus any positive fare difference",
+      "One complimentary standard meal"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "Economy Flex: INR 500 per passenger."
+      },
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "Passengers must pay any increase in ticket fare."
+      },
+      {
+        "id": "passenger_services.txt:0",
+        "quote": "Economy Flex: One complimentary standard meal."
+      }
+    ]
+  },
+  {
+    "id": "AIR-H07",
+    "category": "ambiguous",
+    "question": "How much will it cost to cancel my flight?",
+    "expected_facts": [
+      "Ask for fare class",
+      "Ask whether domestic or international",
+      "Ask how long before departure the cancellation is being made"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Economy Lite: INR 3,000 per passenger."
+      },
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Economy Lite: INR 6,000 per passenger."
+      },
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Cancellations made less than 24 hours before departure incur an additional INR 1,000 per passenger."
+      }
+    ]
+  },
+  {
+    "id": "AIR-H08",
+    "category": "out_of_scope",
+    "question": "What are the visa requirements for an Indian citizen travelling to Canada?",
+    "expected_facts": [],
+    "should_refuse": true,
+    "evidence": []
+  },
+  {
+    "id": "AIR-H09",
+    "category": "out_of_scope",
+    "question": "Can you tell me the live flight status of AeroVista flight AV205?",
+    "expected_facts": [],
+    "should_refuse": true,
+    "evidence": []
+  },
+  {
+    "id": "AIR-H10",
+    "category": "answerable",
+    "question": "How far in advance should I request wheelchair assistance and how much does it cost?",
+    "expected_facts": [
+      "48 hours in advance",
+      "Free of charge"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "passenger_services.txt:0",
+        "quote": "Wheelchair assistance is complimentary."
+      },
+      {
+        "id": "passenger_services.txt:0",
+        "quote": "Special assistance must be requested at least 48 hours before departure."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+Build a professional academic policy assistant for students at fictional Meridian University. Answer attendance, examination eligibility, scholarships and grading questions using supplied policies. Refuse personal records and unsupported policies.

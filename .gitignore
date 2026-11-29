@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*_backup.py
+artifacts/*_backup/
+*.tmp
+partial_scorecard_*.json
+partial_holdout_*.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+partial_eval_set.json

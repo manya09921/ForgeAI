@@ -1,0 +1,6 @@
+sku,name,price_inr,warranty_months,category
+N101,Desk Lamp,1200,12,lighting
+N102,Travel Mug,650,6,kitchen
+N103,Keyboard,2400,24,electronics
+N104,USB Hub,1500,12,electronics
+N105,Notebook,200,0,stationery

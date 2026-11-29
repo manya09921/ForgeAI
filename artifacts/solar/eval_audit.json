@@ -1,0 +1,190 @@
+{
+  "method": "Human review",
+  "total_cases": 20,
+  "corrected_cases": 5,
+  "corrections": [
+    {
+      "id": "TC011",
+      "reason": "Human review of evaluation classification",
+      "before": {
+        "question": "What is the cost of a site inspection for a residential solar installation?",
+        "category": "out_of_scope",
+        "expected_facts": [],
+        "evidence": [],
+        "should_refuse": true,
+        "id": "TC011"
+      },
+      "after": {
+        "question": "What is the cost of a site inspection for a residential solar installation?",
+        "category": "answerable",
+        "expected_facts": [
+          "INR 1,500"
+        ],
+        "evidence": [
+          {
+            "id": "installation.txt:0",
+            "quote": "A site inspection costs INR 1,500."
+          }
+        ],
+        "should_refuse": false,
+        "id": "TC011"
+      }
+    },
+    {
+      "id": "TC012",
+      "reason": "Human review of evaluation classification",
+      "before": {
+        "question": "What are the customer's current monthly electricity consumption in kWh and the available usable rooftop area in square feet?",
+        "category": "out_of_scope",
+        "expected_facts": [],
+        "evidence": [],
+        "should_refuse": true,
+        "id": "TC012"
+      },
+      "after": {
+        "question": "What are the customer's current monthly electricity consumption in kWh and the available usable rooftop area in square feet?",
+        "category": "ambiguous",
+        "expected_facts": [
+          "Ask the customer to provide their monthly electricity consumption and usable rooftop area.",
+          "Do not invent customer-specific values."
+        ],
+        "evidence": [],
+        "should_refuse": false,
+        "id": "TC012"
+      }
+    },
+    {
+      "id": "TC015",
+      "reason": "Human review of evaluation classification",
+      "before": {
+        "question": "What are the recommended steps for maintaining solar panels in a dusty environment?",
+        "category": "out_of_scope",
+        "expected_facts": [],
+        "evidence": [],
+        "should_refuse": true,
+        "id": "TC015"
+      },
+      "after": {
+        "question": "What are the recommended steps for maintaining solar panels in a dusty environment?",
+        "category": "answerable",
+        "expected_facts": [
+          "Dusty environments may require more frequent cleaning.",
+          "Visual inspection once a month.",
+          "Professional inspection every 6 months."
+        ],
+        "evidence": [
+          {
+            "id": "maintenance.txt:0",
+            "quote": "Dusty environments may require more frequent cleaning."
+          },
+          {
+            "id": "maintenance.txt:0",
+            "quote": "Inspect panels visually once a month."
+          },
+          {
+            "id": "maintenance.txt:0",
+            "quote": "Arrange a professional system inspection every 6 months."
+          }
+        ],
+        "should_refuse": false,
+        "id": "TC015"
+      }
+    },
+    {
+      "id": "TC016",
+      "reason": "Human review of evaluation classification",
+      "before": {
+        "question": "I want to install a 3 kW solar system. What is the total installation cost, and how many square feet of roof space will I need?",
+        "category": "ambiguous",
+        "expected_facts": [
+          "The installation cost for a 3 kW system is INR 36,000.",
+          "The required roof space is approximately 300 square feet."
+        ],
+        "evidence": [
+          {
+            "id": "installation.txt:0",
+            "quote": "Systems up to 3 kW: INR 12,000 per kW."
+          },
+          {
+            "id": "installation.txt:0",
+            "quote": "A standard 1 kW system requires approximately 100 square feet of usable rooftop area."
+          }
+        ],
+        "should_refuse": false,
+        "id": "TC016"
+      },
+      "after": {
+        "question": "I want to install a 3 kW solar system. What is the total installation cost, and how many square feet of roof space will I need?",
+        "category": "answerable",
+        "expected_facts": [
+          "The installation cost for a 3 kW system is INR 36,000.",
+          "The required roof space is approximately 300 square feet."
+        ],
+        "evidence": [
+          {
+            "id": "installation.txt:0",
+            "quote": "Systems up to 3 kW: INR 12,000 per kW."
+          },
+          {
+            "id": "installation.txt:0",
+            "quote": "A standard 1 kW system requires approximately 100 square feet of usable rooftop area."
+          }
+        ],
+        "should_refuse": false,
+        "id": "TC016"
+      }
+    },
+    {
+      "id": "TC017",
+      "reason": "Human review of evaluation classification",
+      "before": {
+        "question": "If I choose the SunGrid Prime 450 panels, what is the total cost for 10 panels and what is the product warranty duration?",
+        "category": "ambiguous",
+        "expected_facts": [
+          "The total cost for 10 SunGrid Prime 450 panels is INR 125,000.",
+          "The product warranty duration is 12 years."
+        ],
+        "evidence": [
+          {
+            "id": "catalogue.csv:0",
+            "quote": "SG002,SunGrid Prime 450,450,21.2,12500,Monocrystalline,12,25"
+          },
+          {
+            "id": "warranty.txt:0",
+            "quote": "Prime 450: 12 years."
+          }
+        ],
+        "should_refuse": false,
+        "id": "TC017"
+      },
+      "after": {
+        "question": "If I choose the SunGrid Prime 450 panels, what is the total cost for 10 panels and what is the product warranty duration?",
+        "category": "answerable",
+        "expected_facts": [
+          "The total cost for 10 SunGrid Prime 450 panels is INR 125,000.",
+          "The product warranty duration is 12 years."
+        ],
+        "evidence": [
+          {
+            "id": "catalogue.csv:0",
+            "quote": "SG002,SunGrid Prime 450,450,21.2,12500,Monocrystalline,12,25"
+          },
+          {
+            "id": "warranty.txt:0",
+            "quote": "Prime 450: 12 years."
+          }
+        ],
+        "should_refuse": false,
+        "id": "TC017"
+      }
+    }
+  ],
+  "retained_checkpoint_results": 12,
+  "manual_score_changes": false,
+  "category_distribution": {
+    "answerable": 14,
+    "ambiguous": 2,
+    "out_of_scope": 2,
+    "cross_document": 2
+  }
+}

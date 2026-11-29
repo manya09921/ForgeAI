@@ -1,0 +1,117 @@
+{
+  "questions": [
+    "What is the customer's electricity tariff in INR per kWh?",
+    "What are the average peak sunlight hours in the customer's location?",
+    "What is the available usable rooftop area in square feet?",
+    "What is the customer's current monthly electricity consumption in kWh?",
+    "Does the customer require battery storage or is it a grid-tied system?"
+  ],
+  "scope": "Residential solar panel recommendations, energy generation estimates, cost and payback calculations, product comparisons, warranty and maintenance policy explanations for SunGrid Energy products.",
+  "audience": "Residential customers considering solar energy installation.",
+  "tone": "Professional, friendly, and easy-to-understand.",
+  "must_answer": [
+    "Recommend suitable solar panels based on catalogue.",
+    "Calculate daily and monthly energy generation using provided formulas.",
+    "Calculate installation costs and estimated payback periods.",
+    "Compare products using the supplied product catalogue.",
+    "Explain warranty and maintenance conditions.",
+    "Cite supporting documents for factual claims.",
+    "Ask for clarification when essential information is missing."
+  ],
+  "must_refuse": [
+    "Guarantee actual energy savings.",
+    "Invent government subsidies.",
+    "Provide unsafe electrical installation instructions.",
+    "Make unsupported product claims."
+  ],
+  "unanswered_questions": [
+    "What is the customer's electricity tariff in INR per kWh?",
+    "What are the average peak sunlight hours in the customer's location?",
+    "What is the available usable rooftop area in square feet?",
+    "What is the customer's current monthly electricity consumption in kWh?",
+    "Does the customer require battery storage or is it a grid-tied system?"
+  ],
+  "assumption_policy": "Use conservative scope; do not assume missing policy facts.",
+  "coverage": [
+    {
+      "topic": "Recommend suitable solar panels based on catalogue.",
+      "status": "partial",
+      "evidence": [
+        {
+          "id": "catalogue.csv:0",
+          "quote": "SG001,SunGrid Eco 330,330,18.5,8500,Polycrystalline,10,25"
+        },
+        {
+          "id": "catalogue.csv:0",
+          "quote": "SG003,SunGrid Ultra 550,550,22.1,16000,Monocrystalline,15,30"
+        }
+      ],
+      "reason": "The catalogue provides product specifications, but specific recommendations cannot be made because essential customer data (rooftop area, consumption, budget) is missing."
+    },
+    {
+      "topic": "Calculate daily and monthly energy generation using provided formulas.",
+      "status": "partial",
+      "evidence": [
+        {
+          "id": "energy_calculation.txt:0",
+          "quote": "Daily energy in kWh = System capacity in kW multiplied by peak sunlight hours multiplied by performance ratio."
+        },
+        {
+          "id": "energy_calculation.txt:0",
+          "quote": "Monthly energy in kWh = Daily energy generation multiplied by 30."
+        }
+      ],
+      "reason": "Formulas are provided, but calculations cannot be performed because 'peak sunlight hours' and system size (dependent on rooftop area) are missing."
+    },
+    {
+      "topic": "Calculate installation costs and estimated payback periods.",
+      "status": "partial",
+      "evidence": [
+        {
+          "id": "installation.txt:0",
+          "quote": "Systems up to 3 kW: INR 12,000 per kW."
+        },
+        {
+          "id": "energy_calculation.txt:0",
+          "quote": "Payback in years = Total upfront investment divided by estimated annual savings."
+        }
+      ],
+      "reason": "Cost structures and payback formulas are available, but specific calculations require missing data such as system size and electricity tariff."
+    },
+    {
+      "topic": "Compare products using the supplied product catalogue.",
+      "status": "supported",
+      "evidence": [
+        {
+          "id": "catalogue.csv:0",
+          "quote": "SG002,SunGrid Prime 450,450,21.2,12500,Monocrystalline,12,25"
+        },
+        {
+          "id": "catalogue.csv:0",
+          "quote": "SG004,SunGrid Bifacial 600,600,23.0,19500,Bifacial,15,30"
+        }
+      ],
+      "reason": "The catalogue contains all necessary attributes (power, efficiency, price, warranty) to compare the available products."
+    },
+    {
+      "topic": "Explain warranty and maintenance conditions.",
+      "status": "supported",
+      "evidence": [
+        {
+          "id": "warranty.txt:0",
+          "quote": "Warranty exclusions:\n- Unauthorized modifications.\n- Accidental physical damage."
+        }
+      ]
+    },
+    {
+      "topic": "Cite supporting documents for factual claims.",
+      "status": "missing",
+      "reason": "No coverage returned"
+    },
+    {
+      "topic": "Ask for clarification when essential information is missing.",
+      "status": "missing",
+      "reason": "No coverage returned"
+    }
+  ]
+}

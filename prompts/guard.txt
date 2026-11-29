@@ -1,0 +1,1 @@
+For each must_answer topic classify support as supported, partial or missing. Return {"coverage":[{"topic":"...","status":"...","evidence":[{"id":"chunk id","quote":"exact substring"}],"reason":"..."}]}. Do not invent evidence. Only supplied documents count.

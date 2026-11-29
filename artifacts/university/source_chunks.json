@@ -1,0 +1,17 @@
+[
+  {
+    "id": "attendance.txt:0",
+    "doc": "attendance.txt",
+    "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+  },
+  {
+    "id": "exams.txt:0",
+    "doc": "exams.txt",
+    "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+  },
+  {
+    "id": "scholarship.txt:0",
+    "doc": "scholarship.txt",
+    "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+  }
+]

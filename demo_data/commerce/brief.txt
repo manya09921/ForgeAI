@@ -1,0 +1,1 @@
+Build a customer support assistant for fictional Northstar Shop. Answer product price, warranty, return eligibility and refund calculations using supplied documents and catalogue. Use CSV lookup and arithmetic when needed. Refuse unsupported promises and unrelated requests.

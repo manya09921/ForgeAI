@@ -1,0 +1,34 @@
+﻿AEROVISTA AIRLINES - CANCELLATION AND REFUND POLICY
+
+Domestic flight cancellation charges:
+- Economy Lite: INR 3,000 per passenger.
+- Economy Flex: INR 1,500 per passenger.
+- Business: INR 1,000 per passenger.
+
+International flight cancellation charges:
+- Economy Lite: INR 6,000 per passenger.
+- Economy Flex: INR 3,500 per passenger.
+- Business: INR 2,000 per passenger.
+
+Cancellation conditions:
+- Standard cancellation charges apply when tickets are cancelled at least 24 hours before departure.
+- Cancellations made less than 24 hours before departure incur an additional INR 1,000 per passenger.
+- Passengers who fail to board without cancelling are considered no-show passengers.
+- No-show passengers are eligible for a refund of refundable taxes only.
+
+Refund calculation:
+- Eligible refund = Ticket amount minus cancellation charges and non-refundable fees.
+- The eligible refund cannot be less than zero.
+- Convenience fees are non-refundable.
+- Cancellation charges apply separately to each passenger.
+
+Airline-initiated cancellations:
+- Passengers may choose a full refund or an alternative flight at no additional charge.
+- Standard cancellation penalties do not apply.
+
+Refund processing:
+- Credit and debit card payments: 7 to 10 working days.
+- UPI payments: 3 to 5 working days.
+- Travel agency bookings must be processed through the original booking agency.
+
+Refund approval is subject to verification of booking details.

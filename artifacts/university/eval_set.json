@@ -1,0 +1,302 @@
+[
+  {
+    "question": "What is the minimum CGPA required for a merit scholarship and what attendance percentage is needed for its renewal?",
+    "category": "answerable",
+    "expected_facts": [
+      "Minimum CGPA of 8.5",
+      "At least 80% attendance in each course"
+    ],
+    "evidence": [
+      {
+        "id": "scholarship.txt:0",
+        "quote": "Merit scholarships require a CGPA of 8.5 or higher"
+      },
+      {
+        "id": "scholarship.txt:0",
+        "quote": "Renewal requires at least 80% attendance in each course."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC001"
+  },
+  {
+    "question": "What is the fee for a supplementary exam and what is the deadline for final examination registration?",
+    "category": "answerable",
+    "expected_facts": [
+      "INR 800",
+      "14 days before the exam"
+    ],
+    "evidence": [
+      {
+        "id": "exams.txt:0",
+        "quote": "A supplementary exam costs INR 800."
+      },
+      {
+        "id": "exams.txt:0",
+        "quote": "Final examination registration closes 14 days before the exam."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC002"
+  },
+  {
+    "question": "What is the deadline for submitting a medical exception application for attendance, and who must approve it?",
+    "category": "answerable",
+    "expected_facts": [
+      "Applications must be submitted within seven days of returning.",
+      "Approval is required from the dean."
+    ],
+    "evidence": [
+      {
+        "id": "attendance.txt:0",
+        "quote": "Medical exceptions require approval from the dean"
+      },
+      {
+        "id": "attendance.txt:0",
+        "quote": "Applications must be submitted within seven days of returning."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC003"
+  },
+  {
+    "question": "What is the cost of requesting a revaluation for a course, and within what timeframe must this request be made?",
+    "category": "answerable",
+    "expected_facts": [
+      "The cost is INR 300 per course.",
+      "The request must be made within ten days of results."
+    ],
+    "evidence": [
+      {
+        "id": "exams.txt:0",
+        "quote": "Students may request revaluation within ten days of results for INR 300 per course."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC004"
+  },
+  {
+    "question": "What is the passing mark required for a final exam and what score is needed to achieve a Grade A at Meridian University?",
+    "category": "answerable",
+    "expected_facts": [
+      "The passing mark is 40 out of 100.",
+      "A Grade A requires 80 marks."
+    ],
+    "evidence": [
+      {
+        "id": "exams.txt:0",
+        "quote": "Passing requires 40 marks out of 100."
+      },
+      {
+        "id": "exams.txt:0",
+        "quote": "A grade of A requires 80 marks."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC005"
+  },
+  {
+    "question": "What percentage of tuition does a merit scholarship cover, and does it include examination fees?",
+    "category": "answerable",
+    "expected_facts": [
+      "The scholarship covers 25% of tuition.",
+      "It does not cover examination fees."
+    ],
+    "evidence": [
+      {
+        "id": "scholarship.txt:0",
+        "quote": "The scholarship covers 25% of tuition only, not examination fees."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC006"
+  },
+  {
+    "question": "What are the eligibility requirements for a merit scholarship at Meridian University?",
+    "category": "answerable",
+    "expected_facts": [
+      "A CGPA of 8.5 or higher",
+      "No failed courses"
+    ],
+    "evidence": [
+      {
+        "id": "scholarship.txt:0",
+        "quote": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC007"
+  },
+  {
+    "question": "Who handles appeals for scholarships at Meridian University?",
+    "category": "answerable",
+    "expected_facts": [
+      "The financial aid office"
+    ],
+    "evidence": [
+      {
+        "id": "scholarship.txt:0",
+        "quote": "The financial aid office handles appeals."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC008"
+  },
+  {
+    "question": "What is the standard examination fee at Meridian University, and how much does it cost to take a supplementary exam?",
+    "category": "answerable",
+    "expected_facts": [
+      "The standard examination fee is INR 500.",
+      "A supplementary exam costs INR 800."
+    ],
+    "evidence": [
+      {
+        "id": "exams.txt:0",
+        "quote": "pay the examination fee of INR 500. A supplementary exam costs INR 800."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC009"
+  },
+  {
+    "question": "What are the specific requirements a student must meet to be eligible for a merit scholarship?",
+    "category": "answerable",
+    "expected_facts": [
+      "A CGPA of 8.5 or higher is required.",
+      "The student must have no failed courses."
+    ],
+    "evidence": [
+      {
+        "id": "scholarship.txt:0",
+        "quote": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC010"
+  },
+  {
+    "question": "What are the current exchange rates for Meridian University's tuition fees?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC011"
+  },
+  {
+    "question": "Can I get a personal recommendation letter from the Meridian University dean for my job application?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC012"
+  },
+  {
+    "question": "What are the current tuition fee structures for international students at Meridian University?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC013"
+  },
+  {
+    "question": "Can the Meridian University legal team provide advice on my personal visa application status?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC014"
+  },
+  {
+    "question": "What are the parking regulations for faculty members at Meridian University?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC015"
+  },
+  {
+    "question": "How is laboratory attendance calculated for final exam eligibility at Meridian University?",
+    "category": "ambiguous",
+    "expected_facts": [
+      "The policy states laboratory attendance is calculated separately, but does not specify the exact calculation method."
+    ],
+    "evidence": [
+      {
+        "id": "attendance.txt:0",
+        "quote": "Laboratory attendance is calculated separately."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC016"
+  },
+  {
+    "question": "What are the specific criteria for calculating the attendance percentage required to sit the final exam?",
+    "category": "ambiguous",
+    "expected_facts": [
+      "The policy specifies a 75% attendance requirement but does not detail the specific method for calculating the percentage (e.g., total classes vs. contact hours)."
+    ],
+    "evidence": [
+      {
+        "id": "attendance.txt:0",
+        "quote": "Students must maintain 75% attendance in each course to sit the final exam."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC017"
+  },
+  {
+    "question": "What are the specific rules for laboratory attendance at Meridian University?",
+    "category": "ambiguous",
+    "expected_facts": [
+      "The document states that laboratory attendance is calculated separately, but does not provide the specific calculation rules or formula."
+    ],
+    "evidence": [
+      {
+        "id": "attendance.txt:0",
+        "quote": "Laboratory attendance is calculated separately."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC018"
+  },
+  {
+    "question": "If a student maintains 76% attendance in a course, what is the minimum fee they must pay to register for the final exam?",
+    "category": "cross_document",
+    "expected_facts": [
+      "The student is eligible to sit for the exam because 76% exceeds the 75% attendance requirement.",
+      "The examination fee is INR 500."
+    ],
+    "evidence": [
+      {
+        "id": "attendance.txt:0",
+        "quote": "Students must maintain 75% attendance in each course to sit the final exam."
+      },
+      {
+        "id": "exams.txt:0",
+        "quote": "Students must satisfy the attendance policy and pay the examination fee of INR 500."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC019"
+  },
+  {
+    "question": "What is the standard attendance percentage required to sit for a final exam, and what is the minimum tuition fee a student must pay if they do not hold a merit scholarship?",
+    "category": "cross_document",
+    "expected_facts": [
+      "The standard attendance requirement is 75%.",
+      "The merit scholarship covers 25% of tuition."
+    ],
+    "evidence": [
+      {
+        "id": "attendance.txt:0",
+        "quote": "Students must maintain 75% attendance in each course to sit the final exam."
+      },
+      {
+        "id": "scholarship.txt:0",
+        "quote": "The scholarship covers 25% of tuition only, not examination fees."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC020"
+  }
+]

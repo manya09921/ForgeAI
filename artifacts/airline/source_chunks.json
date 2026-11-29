@@ -1,0 +1,57 @@
+[
+  {
+    "id": "baggage.txt:0",
+    "doc": "baggage.txt",
+    "text": "AEROVISTA AIRLINES - BAGGAGE POLICY\n\nCabin baggage allowance:\n- Economy Lite: 7 kg.\n- Economy Flex: 7 kg.\n- Business: 12 kg.\n- Maximum cabin baggage dimensions: 55 x 35 x 25 cm.\n\nChecked baggage allowance:\n- Economy Lite: 15 kg.\n- Economy Flex: 25 kg.\n- Business: 35 kg.\n\nExcess baggage charges:\n- Domestic flights: INR 600 per additional kg.\n- International flights: INR 1,200 per additional kg.\n- Excess baggage weight is rounded up to the next whole kg.\n- Excess baggage charge = Additional chargeable weight multiplied by the applicable rate.\n\nBaggage restrictions:\n- Maximum weight per checked bag is 32 kg.\n- Bags exceeding 32 kg must be repacked.\n- Power banks and spare lithium batteries must be carried in cabin baggage.\n- Explosives and flammable materials are prohibited.\n\nSpecial baggage:\n- Sports equipment handling charge: INR 1,500 per item.\n- Musical instrument handling charge: INR 1"
+  },
+  {
+    "id": "baggage.txt:800",
+    "doc": "baggage.txt",
+    "text": "\n- Sports equipment handling charge: INR 1,500 per item.\n- Musical instrument handling charge: INR 1,000 per item.\n- These handling charges are additional to applicable excess baggage charges.\n\nLost or damaged baggage:\n- Passengers must report missing baggage at the airport baggage assistance counter.\n- Damaged baggage must be reported within 7 days of arrival.\n- Missing baggage investigations may take up to 21 days.\n- Compensation is subject to investigation and approval.\n"
+  },
+  {
+    "id": "cancellation.txt:0",
+    "doc": "cancellation.txt",
+    "text": "AEROVISTA AIRLINES - CANCELLATION AND REFUND POLICY\n\nDomestic flight cancellation charges:\n- Economy Lite: INR 3,000 per passenger.\n- Economy Flex: INR 1,500 per passenger.\n- Business: INR 1,000 per passenger.\n\nInternational flight cancellation charges:\n- Economy Lite: INR 6,000 per passenger.\n- Economy Flex: INR 3,500 per passenger.\n- Business: INR 2,000 per passenger.\n\nCancellation conditions:\n- Standard cancellation charges apply when tickets are cancelled at least 24 hours before departure.\n- Cancellations made less than 24 hours before departure incur an additional INR 1,000 per passenger.\n- Passengers who fail to board without cancelling are considered no-show passengers.\n- No-show passengers are eligible for a refund of refundable taxes only.\n\nRefund calculation:\n- Eligible refund = Ticket amount minus cancellation charges and non-refundable fees.\n- The eligible refund cannot be l"
+  },
+  {
+    "id": "cancellation.txt:800",
+    "doc": "cancellation.txt",
+    "text": " Ticket amount minus cancellation charges and non-refundable fees.\n- The eligible refund cannot be less than zero.\n- Convenience fees are non-refundable.\n- Cancellation charges apply separately to each passenger.\n\nAirline-initiated cancellations:\n- Passengers may choose a full refund or an alternative flight at no additional charge.\n- Standard cancellation penalties do not apply.\n\nRefund processing:\n- Credit and debit card payments: 7 to 10 working days.\n- UPI payments: 3 to 5 working days.\n- Travel agency bookings must be processed through the original booking agency.\n\nRefund approval is subject to verification of booking details.\n"
+  },
+  {
+    "id": "checkin.txt:0",
+    "doc": "checkin.txt",
+    "text": "AEROVISTA AIRLINES - CHECK-IN AND BOARDING POLICY\n\nOnline check-in:\n- Domestic flights: Opens 48 hours before departure.\n- International flights: Opens 24 hours before departure.\n- Online check-in closes 2 hours before departure.\n\nAirport check-in:\n- Domestic check-in counters open 3 hours before departure.\n- International check-in counters open 4 hours before departure.\n- Domestic check-in counters close 45 minutes before departure.\n- International check-in counters close 60 minutes before departure.\n\nBoarding:\n- Domestic boarding begins 40 minutes before departure.\n- International boarding begins 60 minutes before departure.\n- Boarding gates close 20 minutes before departure.\n- Passengers arriving after gate closure may be denied boarding.\n\nTravel documents:\n- Domestic passengers must carry valid government-issued identification.\n- International passengers must carry a valid passport a"
+  },
+  {
+    "id": "checkin.txt:800",
+    "doc": "checkin.txt",
+    "text": "rry valid government-issued identification.\n- International passengers must carry a valid passport and applicable travel documents.\n- Passengers are responsible for verifying destination-specific visa requirements.\n\nSeat selection:\n- Economy Lite: Standard seat selection costs INR 350.\n- Economy Flex: Standard seat selection is complimentary.\n- Business: Complimentary seat selection is included.\n\nPassengers requiring special assistance should contact customer support at least 48 hours before departure.\n\nAll timings are based on the scheduled departure time in the departure airport's local time zone.\n"
+  },
+  {
+    "id": "fare_classes.csv:0",
+    "doc": "fare_classes.csv",
+    "text": "fare_id,fare_class,cabin_baggage_kg,checked_baggage_kg,domestic_cancellation_inr,international_cancellation_inr,domestic_rescheduling_inr,international_rescheduling_inr,seat_selection_inr\nAV001,Economy Lite,7,15,3000,6000,2000,4000,350\nAV002,Economy Flex,7,25,1500,3500,500,1500,0\nAV003,Business,12,35,1000,2000,0,0,0\n"
+  },
+  {
+    "id": "passenger_services.txt:0",
+    "doc": "passenger_services.txt",
+    "text": "AEROVISTA AIRLINES - PASSENGER SERVICES POLICY\n\nSpecial assistance:\n- Wheelchair assistance is complimentary.\n- Special assistance must be requested at least 48 hours before departure.\n- Medical clearance may be required for passengers with specific medical conditions.\n\nInfant travel:\n- Children below 2 years are classified as infants.\n- Domestic infant travel charge: INR 1,500.\n- International infant travel charge: INR 3,500.\n- Each adult passenger may accompany one infant.\n- Infants receive a checked baggage allowance of 10 kg.\n\nUnaccompanied minors:\n- Children aged 5 to 11 travelling alone must use the unaccompanied minor service.\n- Domestic service charge: INR 2,500.\n- International service charge: INR 5,000.\n- The service must be requested at least 72 hours before departure.\n\nMeal services:\n- Economy Lite: Standard meal costs INR 450.\n- Economy Flex: One complimentary standard meal."
+  },
+  {
+    "id": "passenger_services.txt:800",
+    "doc": "passenger_services.txt",
+    "text": "vices:\n- Economy Lite: Standard meal costs INR 450.\n- Economy Flex: One complimentary standard meal.\n- Business: Complimentary premium meals.\n- Special meals must be requested at least 24 hours before departure.\n\nPet travel:\n- Advance approval is mandatory.\n- Domestic pet handling charge: INR 4,000.\n- International pet handling charge: INR 8,000.\n- Acceptance depends on aircraft capacity and applicable regulations.\n\nCustomer support:\n- Customer support is available 24 hours a day.\n- Standard complaints receive an initial response within 48 hours.\n- Refund-related complaints are reviewed within 7 working days.\n\nThe airline assistant cannot provide medical advice, visa advice or guaranteed booking confirmations.\n"
+  },
+  {
+    "id": "rescheduling.txt:0",
+    "doc": "rescheduling.txt",
+    "text": "AEROVISTA AIRLINES - FLIGHT RESCHEDULING POLICY\n\nDomestic flight rescheduling charges:\n- Economy Lite: INR 2,000 per passenger.\n- Economy Flex: INR 500 per passenger.\n- Business: No rescheduling charge.\n\nInternational flight rescheduling charges:\n- Economy Lite: INR 4,000 per passenger.\n- Economy Flex: INR 1,500 per passenger.\n- Business: No rescheduling charge.\n\nRescheduling conditions:\n- Flight changes must be requested at least 4 hours before departure.\n- Rescheduling is subject to seat availability.\n- Passengers must pay any increase in ticket fare.\n- If the new ticket fare is lower, the fare difference is not refunded.\n- Rescheduling charges apply separately to each passenger.\n\nCost calculation:\n- Total rescheduling cost = Rescheduling charge plus positive fare difference.\n- Additional service charges may apply to travel agency bookings.\n\nPassenger name changes:\n- Minor spelling cor"
+  },
+  {
+    "id": "rescheduling.txt:800",
+    "doc": "rescheduling.txt",
+    "text": "l service charges may apply to travel agency bookings.\n\nPassenger name changes:\n- Minor spelling corrections of up to 3 characters are permitted.\n- Name correction charge: INR 500.\n- Tickets cannot be transferred to another passenger.\n\nAirline-initiated schedule changes:\n- Passengers may accept the revised schedule.\n- Passengers may request an alternative available flight without a rescheduling charge.\n- If the schedule change exceeds 3 hours, passengers may request a full refund.\n\nAll modifications are subject to booking verification.\n"
+  }
+]

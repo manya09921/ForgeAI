@@ -1,0 +1,19 @@
+[
+  {
+    "iteration": 1,
+    "changes": [
+      {
+        "field": "system_prompt",
+        "append": "Distinguish in-scope supported requests from unsupported or prohibited requests; clarify ambiguity.",
+        "reason": "wrong_refusal",
+        "failure_ids": [
+          "TC011",
+          "TC013"
+        ]
+      }
+    ],
+    "before": 0.9,
+    "after": 0.9,
+    "accepted": true
+  }
+]

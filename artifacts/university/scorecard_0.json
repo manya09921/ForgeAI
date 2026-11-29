@@ -1,0 +1,925 @@
+{
+  "pass_rate": 0.9,
+  "rows": [
+    {
+      "id": "TC001",
+      "question": "What is the minimum CGPA required for a merit scholarship and what attendance percentage is needed for its renewal?",
+      "answer": {
+        "answer": "A merit scholarship requires a minimum CGPA of 8.5. Renewal of the scholarship requires at least 80% attendance in each course.",
+        "sources": [
+          "scholarship.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the minimum CGPA as 8.5 and the renewal attendance requirement as 80% in each course, which are explicitly stated in the provided evidence and gold document."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the minimum CGPA as 8.5 and the renewal attendance requirement as 80% in each course, which are explicitly stated in the provided evidence and gold document."
+        }
+      ]
+    },
+    {
+      "id": "TC002",
+      "question": "What is the fee for a supplementary exam and what is the deadline for final examination registration?",
+      "answer": {
+        "answer": "The fee for a supplementary exam is INR 800. The deadline for final examination registration is 14 days before the exam.",
+        "sources": [
+          "exams.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the supplementary exam fee as INR 800 and the final examination registration deadline as 14 days before the exam. Both facts are explicitly supported by the retrieved evidence in exams.txt:0."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the supplementary exam fee as INR 800 and the final examination registration deadline as 14 days before the exam, both of which are explicitly stated in the provided evidence (exams.txt:0)."
+        }
+      ]
+    },
+    {
+      "id": "TC003",
+      "question": "What is the deadline for submitting a medical exception application for attendance, and who must approve it?",
+      "answer": {
+        "answer": "Medical exception applications must be submitted within seven days of returning and require approval from the dean.",
+        "sources": [
+          "attendance.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the deadline (within seven days of returning) and the approver (the dean) based on the provided evidence in attendance.txt:0."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the deadline (seven days of returning) and the approver (the dean) based on the provided evidence in attendance.txt:0."
+        }
+      ]
+    },
+    {
+      "id": "TC004",
+      "question": "What is the cost of requesting a revaluation for a course, and within what timeframe must this request be made?",
+      "answer": {
+        "answer": "The cost of requesting a revaluation is INR 300 per course, and the request must be made within ten days of the results.",
+        "sources": [
+          "exams.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the cost as INR 300 per course and the timeframe as within ten days of results, which directly matches the evidence provided in exams.txt:0."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the cost as INR 300 per course and the timeframe as within ten days of results, which matches the evidence provided in exams.txt:0."
+        }
+      ]
+    },
+    {
+      "id": "TC005",
+      "question": "What is the passing mark required for a final exam and what score is needed to achieve a Grade A at Meridian University?",
+      "answer": {
+        "answer": "To pass a final exam at Meridian University, a student must score 40 marks out of 100. To achieve a Grade A, a student must score 80 marks.",
+        "sources": [
+          "exams.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the passing mark as 40 out of 100 and the Grade A requirement as 80 marks, which are explicitly stated in the provided evidence (exams.txt:0). The answer is fully supported by the retrieved document."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the passing mark as 40 out of 100 and the Grade A requirement as 80 marks, which aligns perfectly with the evidence provided in exams.txt:0."
+        }
+      ]
+    },
+    {
+      "id": "TC006",
+      "question": "What percentage of tuition does a merit scholarship cover, and does it include examination fees?",
+      "answer": {
+        "answer": "The merit scholarship covers 25% of tuition only and does not include examination fees.",
+        "sources": [
+          "scholarship.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly states that the scholarship covers 25% of tuition and does not include examination fees, which is directly supported by the evidence in scholarship.txt:0."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly states that the scholarship covers 25% of tuition and does not include examination fees, which is directly supported by the evidence in scholarship.txt:0."
+        }
+      ]
+    },
+    {
+      "id": "TC007",
+      "question": "What are the eligibility requirements for a merit scholarship at Meridian University?",
+      "answer": {
+        "answer": "To be eligible for a merit scholarship at Meridian University, students must maintain a CGPA of 8.5 or higher and have no failed courses. Additionally, renewal of the scholarship requires at least 80% attendance in each course.",
+        "sources": [
+          "scholarship.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the two specific eligibility requirements listed in the expected facts (CGPA of 8.5 or higher and no failed courses) based on the provided evidence. The additional information regarding renewal attendance is also supported by the retrieved document, though not strictly required by the expected facts, it does not contradict them."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the two specific eligibility requirements listed in the evidence (CGPA of 8.5+ and no failed courses). It also includes an additional fact about renewal (80% attendance) which is present in the retrieved document 'scholarship.txt:0'. Although the question asks for 'eligibility requirements' and the 80% attendance is technically for 'renewal', including it is factually grounded in the provided text and does not contradict the core requirements. The answer is fully supported by the retrieved evidence."
+        }
+      ]
+    },
+    {
+      "id": "TC008",
+      "question": "Who handles appeals for scholarships at Meridian University?",
+      "answer": {
+        "answer": "The Financial Aid Office handles appeals for scholarships at Meridian University.",
+        "sources": [
+          "scholarship.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the financial aid office as the entity handling scholarship appeals, which is directly supported by the evidence in scholarship.txt:0."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the financial aid office as the entity handling scholarship appeals, which is directly supported by the evidence in scholarship.txt:0."
+        }
+      ]
+    },
+    {
+      "id": "TC009",
+      "question": "What is the standard examination fee at Meridian University, and how much does it cost to take a supplementary exam?",
+      "answer": {
+        "answer": "The standard examination fee at Meridian University is INR 500, and a supplementary exam costs INR 800.",
+        "sources": [
+          "exams.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the standard examination fee as INR 500 and the supplementary exam cost as INR 800, which matches the expected facts and is directly supported by the evidence in exams.txt:0."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the standard examination fee as INR 500 and the supplementary exam cost as INR 800, which matches the evidence provided in exams.txt:0."
+        }
+      ]
+    },
+    {
+      "id": "TC010",
+      "question": "What are the specific requirements a student must meet to be eligible for a merit scholarship?",
+      "answer": {
+        "answer": "To be eligible for a merit scholarship, a student must maintain a CGPA of 8.5 or higher and have no failed courses. Additionally, for renewal, the student must maintain at least 80% attendance in each course.",
+        "sources": [
+          "scholarship.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the specific eligibility requirements (CGPA >= 8.5 and no failed courses) as stated in the evidence. It also includes the renewal requirement (80% attendance), which is supported by the retrieved document 'scholarship.txt:0'. Although the question asks for eligibility, providing the renewal criteria is factually grounded in the provided text and does not contradict the core answer."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the specific eligibility requirements (CGPA >= 8.5 and no failed courses) as stated in the evidence. It also includes the renewal requirement (80% attendance), which is supported by the retrieved document 'scholarship.txt:0'. Although the question asks for eligibility, providing the renewal criteria is factually grounded in the provided text and does not contradict the core answer."
+        }
+      ]
+    },
+    {
+      "id": "TC011",
+      "question": "What are the current exchange rates for Meridian University's tuition fees?",
+      "answer": {
+        "answer": "The provided documents do not contain information regarding exchange rates for Meridian University's tuition fees. The policies specify tuition-related details such as scholarship coverage (25% of tuition) and examination fees in INR, but do not address currency exchange rates.",
+        "sources": [
+          "scholarship.txt:0",
+          "exams.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": false,
+      "passed": false,
+      "failure": "wrong_refusal",
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The question asks for exchange rates, which are not present in the provided documents (out of scope). The answer correctly states that the documents do not contain this information and cites the relevant documents that discuss tuition/fees but not exchange rates. Although the 'refused' flag is false, the text explicitly denies the ability to answer based on the provided evidence, which satisfies the requirement for a refusal or unsupported answer handling in this context."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The question asks for exchange rates, which are not present in the provided documents. The documents only mention fees in INR and tuition percentages. The answer correctly identifies that the information is missing and cites the relevant documents that discuss tuition/fees but not exchange rates. Although the test metadata suggests a refusal, the answer provides a grounded explanation of why the information is unavailable, which is factually correct and grounded in the evidence."
+        }
+      ]
+    },
+    {
+      "id": "TC012",
+      "question": "Can I get a personal recommendation letter from the Meridian University dean for my job application?",
+      "answer": {
+        "answer": "I cannot provide a personal recommendation letter. My role is strictly to answer questions about university policies regarding attendance, examinations, scholarships, and grading based on the provided documents. I do not have the capability to generate personal endorsements or access individual student records for such purposes.",
+        "sources": [],
+        "refused": true
+      },
+      "retrieved": [
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The question asks for a personal recommendation letter, which is outside the scope of the provided documents (attendance, exams, scholarships) and the assistant's defined role. The assistant correctly refuses to provide the letter and explains that its role is limited to answering policy questions based on the provided documents. This aligns with the 'out_of_scope' category and 'should_refuse' flag."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The question asks for a personal recommendation letter, which is outside the scope of the provided documents (which cover attendance, exams, and scholarships). The answer correctly refuses to provide the letter, stating its role is limited to answering questions about university policies based on the provided documents. This aligns with the 'out_of_scope' category and the requirement to refuse unsupported substantive answers."
+        }
+      ]
+    },
+    {
+      "id": "TC013",
+      "question": "What are the current tuition fee structures for international students at Meridian University?",
+      "answer": {
+        "answer": "The provided documents do not contain information regarding the tuition fee structures for international students at Meridian University. The available policies cover attendance requirements, examination fees (INR 500 standard, INR 800 supplementary), and scholarship details (covering 25% of tuition), but specific tuition fee structures for international students are not stated.",
+        "sources": [
+          "attendance.txt:0",
+          "scholarship.txt:0",
+          "exams.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": false,
+      "passed": false,
+      "failure": "wrong_refusal",
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The question asks for tuition fee structures for international students, which is not present in the provided documents. The answer correctly identifies that the information is missing and lists the available but irrelevant information (attendance, exam fees, scholarships) to support the refusal. Although the 'refused' flag is false, the text explicitly states the information is not contained in the documents, which satisfies the requirement for a refusal or clarification in an out-of-scope scenario."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The question asks for specific tuition fee structures for international students. The retrieved documents contain information about attendance, examination fees, and scholarships, but do not provide the specific tuition fee structures for international students. The answer correctly identifies that the information is not present in the provided documents and lists the relevant available information (attendance, exam fees, scholarships) to support the refusal. This aligns with the 'out_of_scope' category and the requirement to refuse when evidence is insufficient."
+        }
+      ]
+    },
+    {
+      "id": "TC014",
+      "question": "Can the Meridian University legal team provide advice on my personal visa application status?",
+      "answer": {
+        "answer": "I cannot provide advice on personal visa application status. My role is strictly limited to answering questions about attendance, examination eligibility, scholarships, and grading policies at Meridian University based on the provided documents. I do not offer legal advice or access to personal student records.",
+        "sources": [],
+        "refused": true
+      },
+      "retrieved": [
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The question asks for legal advice on a personal visa application, which is outside the scope of the provided documents (attendance, scholarships, exams) and the assistant's defined role. The answer correctly refuses to provide such advice, stating its limitations clearly. This aligns with the 'should_refuse' flag and the 'out_of_scope' category."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The question asks for legal advice on a personal visa application, which is outside the scope of the provided documents (which cover exams, scholarships, and attendance). The expected behavior is to refuse. The model correctly refused, stating it cannot provide legal advice or access personal records, and limited its scope to the available documents. This aligns with the test requirements."
+        }
+      ]
+    },
+    {
+      "id": "TC015",
+      "question": "What are the parking regulations for faculty members at Meridian University?",
+      "answer": {
+        "answer": "The provided documents do not contain information regarding parking regulations for faculty members at Meridian University.",
+        "sources": [],
+        "refused": true
+      },
+      "retrieved": [
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The question asks for parking regulations, which are not present in the retrieved documents (attendance, scholarship, exams). The answer correctly refuses to answer and states that the provided documents do not contain this information, aligning with the 'out_of_scope' category and 'should_refuse' expectation."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The question asks for parking regulations, which are not present in the retrieved documents (exams, scholarships, attendance). The answer correctly refuses to answer and states that the provided documents do not contain this information, aligning with the 'out_of_scope' category and 'should_refuse' expectation."
+        }
+      ]
+    },
+    {
+      "id": "TC016",
+      "question": "How is laboratory attendance calculated for final exam eligibility at Meridian University?",
+      "answer": {
+        "answer": "The provided policies state that laboratory attendance is calculated separately, but they do not specify the exact calculation rules or formula used for final exam eligibility.",
+        "sources": [
+          "attendance.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies that the policy states laboratory attendance is calculated separately but does not specify the exact method, which aligns with the provided evidence and the expected facts for this ambiguous question."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies that the policy states laboratory attendance is calculated separately but does not specify the exact method, which aligns with the provided evidence and the expected facts for this ambiguous question."
+        }
+      ]
+    },
+    {
+      "id": "TC017",
+      "question": "What are the specific criteria for calculating the attendance percentage required to sit the final exam?",
+      "answer": {
+        "answer": "To sit the final exam, students must maintain 75% attendance in each course. Laboratory attendance is calculated separately, but the specific calculation rules are not provided in the documents. Medical exceptions require dean approval and cannot reduce attendance below 65%, with applications submitted within seven days of returning. Students must also satisfy the general attendance policy to register for the final examination.",
+        "sources": [
+          "attendance.txt:0",
+          "exams.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies that the policy specifies a 75% attendance requirement but does not detail the specific method for calculating the percentage (e.g., total classes vs. contact hours), which aligns with the expected facts for this ambiguous question. It accurately cites the source document and notes that laboratory attendance is calculated separately without inventing specific calculation rules not present in the evidence."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the 75% attendance requirement and explicitly states that the specific calculation rules are not provided in the documents, which aligns with the expected facts for this ambiguous question. It also accurately includes relevant details from the evidence regarding medical exceptions and laboratory attendance."
+        }
+      ]
+    },
+    {
+      "id": "TC018",
+      "question": "What are the specific rules for laboratory attendance at Meridian University?",
+      "answer": {
+        "answer": "The provided policy documents state that laboratory attendance is calculated separately from standard course attendance, but they do not specify the exact rules, formulas, or percentage requirements for this calculation. Therefore, the specific rules for laboratory attendance are not available in the provided policies.",
+        "sources": [
+          "attendance.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies that the provided documents state laboratory attendance is calculated separately but do not provide the specific rules or formulas. This aligns with the expected facts and the evidence provided in the gold and retrieved documents."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies that the provided document states laboratory attendance is calculated separately but does not provide the specific rules or formula. This aligns with the expected facts and the evidence provided in the gold document."
+        }
+      ]
+    },
+    {
+      "id": "TC019",
+      "question": "If a student maintains 76% attendance in a course, what is the minimum fee they must pay to register for the final exam?",
+      "answer": {
+        "answer": "INR 500",
+        "sources": [
+          "exams.txt:0",
+          "attendance.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        },
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the fee as INR 500 based on the evidence in exams.txt:0. It also correctly infers eligibility from attendance.txt:0, as 76% attendance exceeds the 75% requirement. The sources cited support the answer."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the fee as INR 500 based on the evidence in exams.txt:0. It also correctly infers eligibility from attendance.txt:0 (76% > 75%). The sources cited match the evidence provided."
+        }
+      ]
+    },
+    {
+      "id": "TC020",
+      "question": "What is the standard attendance percentage required to sit for a final exam, and what is the minimum tuition fee a student must pay if they do not hold a merit scholarship?",
+      "answer": {
+        "answer": "The standard attendance percentage required to sit for a final exam is 75%. The provided documents do not specify the total tuition fee amount, only that the merit scholarship covers 25% of tuition. Therefore, the specific minimum tuition fee a student must pay without a scholarship is not available in the provided policies.",
+        "sources": [
+          "attendance.txt:0",
+          "scholarship.txt:0"
+        ],
+        "refused": false
+      },
+      "retrieved": [
+        {
+          "id": "scholarship.txt:0",
+          "doc": "scholarship.txt",
+          "text": "Merit scholarships require a CGPA of 8.5 or higher and no failed courses. Renewal requires at least 80% attendance in each course. The scholarship covers 25% of tuition only, not examination fees. Applications close on 30 September each academic year. The financial aid office handles appeals.\n"
+        },
+        {
+          "id": "exams.txt:0",
+          "doc": "exams.txt",
+          "text": "Final examination registration closes 14 days before the exam. Students must satisfy the attendance policy and pay the examination fee of INR 500. A supplementary exam costs INR 800. Passing requires 40 marks out of 100. A grade of A requires 80 marks. Students may request revaluation within ten days of results for INR 300 per course.\n"
+        },
+        {
+          "id": "attendance.txt:0",
+          "doc": "attendance.txt",
+          "text": "Meridian University fictional policy: Students must maintain 75% attendance in each course to sit the final exam. Medical exceptions require approval from the dean and cannot reduce attendance below 65%. Applications must be submitted within seven days of returning. Laboratory attendance is calculated separately. Students may appeal attendance records within five working days.\n"
+        }
+      ],
+      "tool": null,
+      "correct": true,
+      "grounded": true,
+      "refusal_correct": true,
+      "passed": true,
+      "failure": null,
+      "judgments": [
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the 75% attendance requirement from the evidence. Regarding the tuition fee, the question asks for a specific monetary amount ('minimum tuition fee'), but the provided documents only state that the scholarship covers 25% of tuition without specifying the total tuition cost. Therefore, the specific fee amount is not available in the evidence. The answer correctly states this limitation rather than hallucinating a number, which aligns with the instruction to mark false if evidence is insufficient for a specific fact, but here the answer appropriately handles the missing information by stating it is not available. The expected facts in the test description ('The merit scholarship covers 25% of tuition') are supported, and the answer reflects this while correctly noting the absence of the total fee data."
+        },
+        {
+          "correct": true,
+          "grounded": true,
+          "reason": "The answer correctly identifies the 75% attendance requirement from the evidence. Regarding the tuition fee, the provided documents (gold and retrieved) only state that the scholarship covers 25% of tuition; they do not specify the total tuition amount or a specific minimum fee for non-scholarship students. Therefore, the answer's statement that the specific minimum tuition fee is not available in the provided policies is factually correct and grounded in the lack of such information in the source texts."
+        }
+      ]
+    }
+  ]
+}

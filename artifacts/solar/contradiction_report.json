@@ -1,0 +1,7 @@
+{
+  "method": "context_aware_numerical_matching",
+  "chunks_scanned": 9,
+  "total_conflicts": 0,
+  "conflicts": [],
+  "limitations": "Rule-based detection of numerical conflicts. Does not guarantee complete document consistency."
+}

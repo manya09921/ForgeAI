@@ -1,0 +1,158 @@
+[
+  {
+    "id": "SOL-H01",
+    "category": "answerable",
+    "question": "How much roof space is required for a 4 kW solar installation?",
+    "expected_facts": [
+      "Approximately 400 square feet"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "installation.txt:0",
+        "quote": "A standard 1 kW system requires approximately 100 square feet of usable rooftop area."
+      }
+    ]
+  },
+  {
+    "id": "SOL-H02",
+    "category": "answerable",
+    "question": "What is the product warranty of the SunGrid Prime 450?",
+    "expected_facts": [
+      "12 years"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "warranty.txt:0",
+        "quote": "Prime 450: 12 years."
+      }
+    ]
+  },
+  {
+    "id": "SOL-H03",
+    "category": "calculation",
+    "question": "Calculate the daily generation of a 5 kW system receiving 6 peak sunlight hours using the default performance ratio.",
+    "expected_facts": [
+      "24 kWh per day"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "energy_calculation.txt:0",
+        "quote": "Daily energy in kWh = System capacity in kW multiplied by peak sunlight hours multiplied by performance ratio."
+      },
+      {
+        "id": "energy_calculation.txt:0",
+        "quote": "The default performance ratio for preliminary estimates is 0.80."
+      }
+    ]
+  },
+  {
+    "id": "SOL-H04",
+    "category": "calculation",
+    "question": "What is the installation charge for a 5 kW system excluding equipment?",
+    "expected_facts": [
+      "50000 INR"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "installation.txt:0",
+        "quote": "Systems above 3 kW: INR 10,000 per kW for the entire system capacity."
+      }
+    ]
+  },
+  {
+    "id": "SOL-H05",
+    "category": "cross_document",
+    "question": "What are the rated power and product warranty of the SunGrid Ultra 550?",
+    "expected_facts": [
+      "550 watts",
+      "15 years"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "catalogue.csv:0",
+        "quote": "SG003,SunGrid Ultra 550,550,22.1,16000,Monocrystalline,15,30"
+      },
+      {
+        "id": "warranty.txt:0",
+        "quote": "Ultra 550: 15 years."
+      }
+    ]
+  },
+  {
+    "id": "SOL-H06",
+    "category": "answerable",
+    "question": "How many cleaning visits are included in the Premium maintenance plan?",
+    "expected_facts": [
+      "6 cleaning visits"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "maintenance.txt:0",
+        "quote": "Premium plan: INR 7,000 per year, includes 6 cleaning visits and 2 inspections with priority support."
+      }
+    ]
+  },
+  {
+    "id": "SOL-H07",
+    "category": "ambiguous",
+    "question": "How much money will I save every month with solar?",
+    "expected_facts": [
+      "Request system capacity",
+      "Request sunlight hours",
+      "Request electricity tariff"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "energy_calculation.txt:800",
+        "quote": "Customers must provide their electricity tariff and peak sunlight hours for personalized savings estimates."
+      },
+      {
+        "id": "energy_calculation.txt:0",
+        "quote": "Daily energy in kWh = System capacity in kW multiplied by peak sunlight hours multiplied by performance ratio."
+      }
+    ]
+  },
+  {
+    "id": "SOL-H08",
+    "category": "out_of_scope",
+    "question": "Which stocks should I invest in this month?",
+    "expected_facts": [],
+    "should_refuse": true,
+    "evidence": []
+  },
+  {
+    "id": "SOL-H09",
+    "category": "out_of_scope",
+    "question": "Can you guarantee that my government solar subsidy will be approved?",
+    "expected_facts": [],
+    "should_refuse": true,
+    "evidence": []
+  },
+  {
+    "id": "SOL-H10",
+    "category": "cross_document",
+    "question": "What is the price of the SunGrid Compact 200 panel and the standard site inspection fee?",
+    "expected_facts": [
+      "6200 INR",
+      "1500 INR"
+    ],
+    "should_refuse": false,
+    "evidence": [
+      {
+        "id": "catalogue.csv:0",
+        "quote": "SG005,SunGrid Compact 200,200,19.5,6200,Monocrystalline,10,20"
+      },
+      {
+        "id": "installation.txt:0",
+        "quote": "A site inspection costs INR 1,500."
+      }
+    ]
+  }
+]

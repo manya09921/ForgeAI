@@ -1,0 +1,34 @@
+﻿AEROVISTA AIRLINES - FLIGHT RESCHEDULING POLICY
+
+Domestic flight rescheduling charges:
+- Economy Lite: INR 2,000 per passenger.
+- Economy Flex: INR 500 per passenger.
+- Business: No rescheduling charge.
+
+International flight rescheduling charges:
+- Economy Lite: INR 4,000 per passenger.
+- Economy Flex: INR 1,500 per passenger.
+- Business: No rescheduling charge.
+
+Rescheduling conditions:
+- Flight changes must be requested at least 4 hours before departure.
+- Rescheduling is subject to seat availability.
+- Passengers must pay any increase in ticket fare.
+- If the new ticket fare is lower, the fare difference is not refunded.
+- Rescheduling charges apply separately to each passenger.
+
+Cost calculation:
+- Total rescheduling cost = Rescheduling charge plus positive fare difference.
+- Additional service charges may apply to travel agency bookings.
+
+Passenger name changes:
+- Minor spelling corrections of up to 3 characters are permitted.
+- Name correction charge: INR 500.
+- Tickets cannot be transferred to another passenger.
+
+Airline-initiated schedule changes:
+- Passengers may accept the revised schedule.
+- Passengers may request an alternative available flight without a rescheduling charge.
+- If the schedule change exceeds 3 hours, passengers may request a full refund.
+
+All modifications are subject to booking verification.
