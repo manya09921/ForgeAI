@@ -17,7 +17,7 @@ def save(path,obj):
 
 def llm(stage, data, judge=False):
     import time
-    from openai import RateLimitError
+    from openai import RateLimitError, BadRequestError
 
     client = OpenAI(
         base_url=os.getenv(
@@ -45,7 +45,12 @@ def llm(stage, data, judge=False):
                 result = client.chat.completions.create(
                     model=model,
                     temperature=0.5 if stage == 'eval' else 0,
-                    max_tokens=800,
+                    max_tokens={
+                        'eval_validate': 200,
+                        'judge': 350,
+                        'tool': 200,
+                        'answer': 600
+                    }.get(stage, 800),
                     messages=[
                         {
                             'role': 'system',
@@ -58,7 +63,8 @@ def llm(stage, data, judge=False):
                             'role': 'user',
                             'content': json.dumps(
                                 data,
-                                ensure_ascii=False
+                                ensure_ascii=False,
+                                separators=(',', ':')
                             )
                         }
                     ],
@@ -68,6 +74,22 @@ def llm(stage, data, judge=False):
                 )
 
                 break
+            except BadRequestError as e: 
+                
+                error = str(e).lower()
+                if (
+                    'failed to validate json' in error
+                    or 'json_validate_failed' in error
+                ):
+                    print(
+                        f"[JSON ERROR] Stage: {stage} | "
+                        f"Retry {attempt + 1}/3",
+                        flush=True
+                    )
+                    result = None
+                    break
+
+                raise
 
             except RateLimitError as e:
 
@@ -138,6 +160,8 @@ def llm(stage, data, judge=False):
                     "[RETRY] Resuming API request...",
                     flush=True
                 )
+        if result is None:
+            continue
 
         try:
             obj = json.loads(
@@ -372,6 +396,17 @@ class Runner:
 
 def make_evals(req, items, checkpoint=None):
     from difflib import SequenceMatcher
+      # Remove redundant coverage evidence from LLM requests.
+    compact_req = dict(req)
+
+    compact_req['coverage'] = [
+        {
+            'topic': c.get('topic'),
+            'status': c.get('status'),
+            'reason': c.get('reason')
+        }
+        for c in req.get('coverage', [])
+    ]
 
     cases = []
     restored = []
@@ -424,7 +459,7 @@ def make_evals(req, items, checkpoint=None):
             generated = llm('eval', {
                 'category': cat,
                 'count': min(2, n - len(accepted)),
-                'requirements': req,
+                'requirements': compact_req,
                 'documents': items,
                 'exclude': [
                     c['question'] for c in cases + accepted
@@ -517,7 +552,7 @@ def make_evals(req, items, checkpoint=None):
 
                     validation = llm('eval_validate', {
                         'case': c,
-                        'requirements': req,
+                        'requirements': compact_req,
                         'documents': items
                     })
 
