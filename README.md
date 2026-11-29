@@ -361,3 +361,53 @@ Unit tests verify selected core functionality but do not guarantee successful li
 ForgeAI treats agent development as a measurable engineering process rather than a one-time prompt-generation task.
 
 Its primary objective is to generate grounded, configurable and auditable agents that can be evaluated, improved and inspected through reproducible artifacts.
+
+## Submission Status
+
+The repository includes two completed demonstration runs across distinct domains:
+
+- **Solar Energy:** 20 evaluation cases, 100% pass rate on the manually audited evaluation dataset.
+- **University:** 20 automatically generated evaluation cases, 90% initial and final pass rates, with one targeted optimization attempt using an earlier implementation.
+
+### Additional Airline Demonstration
+
+The Airline demonstration successfully completed requirements generation, groundability analysis, agent configuration and source indexing.
+
+17 of 20 evaluation cases were generated and validated before the free-tier API daily token quota was exhausted.
+
+The remaining evaluation and optimization stages are pending. No unverified performance results are reported.
+
+### Evaluation Limitations
+
+- Solar results include five manually corrected evaluation cases.
+- University results represent an earlier implementation.
+- Independent holdout evaluation remains pending.
+- The latest implementation has not completed an end-to-end evaluation on unseen documents.
+- Free-tier API limits affected the completion of additional experiments.
+
+
+## Retrieval Improvement: Alphanumeric Query Normalization
+
+During live agent testing, the query "What is the price and warranty of the Ultra550 solar panel?" exposed a retrieval failure.
+
+### Root Cause
+
+The catalogue uses the product name "Ultra 550", whereas the user query contained "Ultra550". The catalogue was absent from the top five retrieved chunks, resulting in an incomplete answer.
+
+### Implemented Solution
+
+- Preserve the original user query.
+- Generate a normalized variant by separating adjacent letters and digits.
+- Compute lexical and semantic similarity across both variants.
+- Retain the existing weighted Reciprocal Rank Fusion strategy.
+- No additional LLM calls are required.
+
+### Verified Results
+
+- Before: catalogue absent from the top five retrieved chunks.
+- After: catalogue retrieved at rank four.
+- All four existing unit tests passed in 9.55 seconds.
+- End-to-end answer verification was blocked by the provider's daily API quota.
+
+This improvement is domain-independent and does not rely on hardcoded product names. Historical evaluation scores remain unchanged because they were recorded before this modification.
+

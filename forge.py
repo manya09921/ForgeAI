@@ -210,18 +210,32 @@ class Index:
         self.lex=self.vec.transform(texts); self.emb=_ENCODER.encode(texts,normalize_embeddings=True)
     def search(self, q, k=4, w=.6):
 
-        # Lexical similarity
+        # Preserve original query and normalize letter-number boundaries
+        normalized = re.sub(
+            r'(?<=[A-Za-z])(?=\d)|(?<=\d)(?=[A-Za-z])',
+            ' ',
+            q
+        )
+
+        queries = [q]
+
+        if normalized != q:
+            queries.append(normalized)
+
+        # Lexical similarity across query variants
         lexical_scores = (
-            self.lex @ self.vec.transform([q]).T
-        ).toarray().ravel()
+            self.lex @ self.vec.transform(queries).T
+        ).toarray().max(axis=1)
 
-        # Semantic similarity
-        query_embedding = _ENCODER.encode(
-            [q],
+        # Semantic similarity across query variants
+        query_embeddings = _ENCODER.encode(
+            queries,
             normalize_embeddings=True
-        )[0]
+        )
 
-        semantic_scores = self.emb @ query_embedding
+        semantic_scores = (
+            self.emb @ query_embeddings.T
+        ).max(axis=1)
 
         # Independent rankings
         lexical_order = np.argsort(

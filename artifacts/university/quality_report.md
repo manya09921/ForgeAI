@@ -16,3 +16,16 @@ Selected tools: []
 
 ## Limitations
 Scores are on the optimization set, not independent generalization evidence. Model judges can be wrong; exact quotes do not guarantee entailment. Tool results are not independently verified.
+
+## Implementation Version and Evaluation Transparency
+
+- This demonstration was completed using an earlier version of ForgeAI.
+- All 20 evaluation cases were automatically generated.
+- The evaluation dataset contains 10 answerable, 5 out-of-scope, 3 ambiguous and 2 cross-document cases.
+- One targeted prompt optimization was attempted.
+- The candidate was accepted because the pass rate did not decrease.
+- Both the initial and final pass rates were 90%.
+- Two structured refusal failures remained unresolved.
+- Subsequent implementation improvements have not been evaluated on this dataset.
+- These results are preserved as historical execution evidence and do not establish the performance of the latest implementation.
+
