@@ -1,4 +1,4 @@
-﻿# ForgeAI - Autonomous AI Agent Factory
+# ForgeAI — Autonomous AI Agent Factory
 
 ForgeAI transforms a natural-language project brief and a collection of source documents into a configurable, grounded, tested and self-optimizing question-answering agent.
 
@@ -78,27 +78,27 @@ Project Brief + Source Documents
 
 ```text
 ForgeAI/
-â”œâ”€â”€ forge.py
-â”œâ”€â”€ resume_build.py
-â”œâ”€â”€ contradictions.py
-â”œâ”€â”€ app.py
-â”œâ”€â”€ regression_test.py
-â”œâ”€â”€ prepare_holdout.py
-â”œâ”€â”€ audit_solar_evals.py
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ .env.example
-â”œâ”€â”€ .gitignore
-â”œâ”€â”€ README.md
-â”œâ”€â”€ prompts/
-â”œâ”€â”€ tests/
-â”œâ”€â”€ regression/
-â”œâ”€â”€ demo_data/
-â”‚   â”œâ”€â”€ solar/
-â”‚   â”œâ”€â”€ airline/
-â”‚   â”œâ”€â”€ university/
-â”‚   â”œâ”€â”€ commerce/
-â”‚   â””â”€â”€ SYNTHESIS.md
-â””â”€â”€ artifacts/
+├── forge.py
+├── resume_build.py
+├── contradictions.py
+├── app.py
+├── regression_test.py
+├── prepare_holdout.py
+├── audit_solar_evals.py
+├── requirements.txt
+├── .env.example
+├── .gitignore
+├── README.md
+├── prompts/
+├── tests/
+├── regression/
+├── demo_data/
+│   ├── solar/
+│   ├── airline/
+│   ├── university/
+│   ├── commerce/
+│   └── SYNTHESIS.md
+└── artifacts/
 ```
 
 ## Installation
@@ -270,7 +270,7 @@ The optimizer performs up to three iterations. Each candidate is evaluated again
 | Demonstration | Baseline | Final | Status |
 |---|---:|---:|---|
 | Solar Energy | 100% | 100% | Completed with human-reviewed evaluation corrections |
-| Airline Policy | Pending | Pending | Build in progress |
+| Airline Policy | 20 generated | Pending | Baseline evaluation interrupted by API quota |
 | University | 90% | 90% | Historical implementation run |
 
 ### Evaluation Transparency
@@ -373,7 +373,7 @@ The repository includes two completed demonstration runs across distinct domains
 
 The Airline demonstration successfully completed requirements generation, groundability analysis, agent configuration and source indexing.
 
-19 of 20 evaluation cases were generated and validated before the free-tier API daily token quota was exhausted.
+All 20 evaluation cases were automatically generated and validated. Baseline evaluation was interrupted by the free-tier API daily token quota.
 
 The remaining evaluation and optimization stages are pending. No unverified performance results are reported.
 
@@ -411,4 +411,21 @@ The catalogue uses the product name "Ultra 550", whereas the user query containe
 
 This improvement is domain-independent and does not rely on hardcoded product names. Historical evaluation scores remain unchanged because they were recorded before this modification.
 
+
+
+## Demo Video
+
+[Watch the ForgeAI Demo (7 minutes 53 seconds)](https://drive.google.com/file/d/1qn3HzW1p_c_GKk966HVrOPbnjZr7M7Nq/view?usp=sharing)
+
+## Final Submission Status
+
+| Demo | Evaluation Cases | Pass Rate | Status |
+|---|---|---|---|
+| Solar Energy | 20/20 | 100% | Completed after manual evaluation audit |
+| University | 20/20 | 90% | Completed using earlier implementation |
+| Airline | 20/20 | Not available | Automatic evaluation generation completed; baseline evaluation interrupted by API quota |
+
+The Airline demonstration successfully generated and semantically validated all 20 evaluation cases without manual corrections. Checkpoint recovery preserved progress across multiple API rate-limit interruptions.
+
+Independent holdout evaluation and complete validation of the latest implementation on unseen documents remain pending.
 

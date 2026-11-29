@@ -1,0 +1,358 @@
+[
+  {
+    "question": "What is the total cost for a passenger in Economy Flex to reschedule their international flight, if the new ticket fare is INR 500 higher than the original fare?",
+    "category": "answerable",
+    "expected_facts": [
+      "The rescheduling charge for Economy Flex international flights is INR 1,500.",
+      "The passenger must pay the fare difference of INR 500.",
+      "The total rescheduling cost is INR 2,000."
+    ],
+    "evidence": [
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "International flight rescheduling charges:\n- Economy Lite: INR 4,000 per passenger.\n- Economy Flex: INR 1,500 per passenger.\n- Business: No rescheduling charge."
+      },
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "Total rescheduling cost = Rescheduling charge plus positive fare difference."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC001"
+  },
+  {
+    "question": "If a Business class passenger cancels a domestic flight 12 hours before departure, what is the total cancellation charge per passenger?",
+    "category": "answerable",
+    "expected_facts": [
+      "The base cancellation charge for Business class domestic flights is INR 1,000.",
+      "An additional INR 1,000 penalty applies because the cancellation is less than 24 hours before departure.",
+      "The total cancellation charge is INR 2,000."
+    ],
+    "evidence": [
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Domestic flight cancellation charges:\n- Economy Lite: INR 3,000 per passenger.\n- Economy Flex: INR 1,500 per passenger.\n- Business: INR 1,000 per passenger."
+      },
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Cancellations made less than 24 hours before departure incur an additional INR 1,000 per passenger."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC002"
+  },
+  {
+    "question": "What is the total excess baggage charge for a Business class passenger on a domestic flight who checks in 40 kg of baggage?",
+    "category": "answerable",
+    "expected_facts": [
+      "The excess weight is 5 kg (40 kg total - 35 kg allowance).",
+      "The total charge is INR 3,000 (5 kg * INR 600/kg)."
+    ],
+    "evidence": [
+      {
+        "id": "baggage.txt:0",
+        "quote": "Checked baggage allowance:\n- Economy Lite: 15 kg.\n- Economy Flex: 25 kg.\n- Business: 35 kg."
+      },
+      {
+        "id": "baggage.txt:0",
+        "quote": "Excess baggage charges:\n- Domestic flights: INR 600 per additional kg.\n- International flights: INR 1,200 per additional kg."
+      },
+      {
+        "id": "baggage.txt:0",
+        "quote": "Excess baggage charge = Additional chargeable weight multiplied by the applicable rate."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC003"
+  },
+  {
+    "question": "What is the charge for a standard seat selection for an Economy Lite passenger, and is it complimentary for an Economy Flex passenger?",
+    "category": "answerable",
+    "expected_facts": [
+      "Standard seat selection for Economy Lite costs INR 350.",
+      "Standard seat selection for Economy Flex is complimentary."
+    ],
+    "evidence": [
+      {
+        "id": "checkin.txt:800",
+        "quote": "Seat selection:\n- Economy Lite: Standard seat selection costs INR 350.\n- Economy Flex: Standard seat selection is complimentary."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC004"
+  },
+  {
+    "question": "What is the service charge for an unaccompanied minor on an international flight, and how far in advance must this service be requested?",
+    "category": "answerable",
+    "expected_facts": [
+      "The service charge for an unaccompanied minor on an international flight is INR 5,000.",
+      "The service must be requested at least 72 hours before departure."
+    ],
+    "evidence": [
+      {
+        "id": "passenger_services.txt:0",
+        "quote": "International service charge: INR 5,000."
+      },
+      {
+        "id": "passenger_services.txt:0",
+        "quote": "The service must be requested at least 72 hours before departure."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC005"
+  },
+  {
+    "question": "If a passenger with an Economy Lite ticket on a domestic flight cancels their booking 48 hours before departure, what is the cancellation charge per passenger?",
+    "category": "answerable",
+    "expected_facts": [
+      "The cancellation charge is INR 3,000 per passenger."
+    ],
+    "evidence": [
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Domestic flight cancellation charges:\n- Economy Lite: INR 3,000 per passenger."
+      },
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Standard cancellation charges apply when tickets are cancelled at least 24 hours before departure."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC006"
+  },
+  {
+    "question": "What is the handling charge for a musical instrument, and how does this charge interact with excess baggage fees?",
+    "category": "answerable",
+    "expected_facts": [
+      "The handling charge for a musical instrument is INR 1,000 per item.",
+      "This charge is additional to applicable excess baggage charges."
+    ],
+    "evidence": [
+      {
+        "id": "baggage.txt:800",
+        "quote": "Musical instrument handling charge: INR 1,000 per item."
+      },
+      {
+        "id": "baggage.txt:800",
+        "quote": "These handling charges are additional to applicable excess baggage charges."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC007"
+  },
+  {
+    "question": "What is the total excess baggage charge for an Economy Lite passenger on an international flight who checks in 30 kg of baggage?",
+    "category": "answerable",
+    "expected_facts": [
+      "The checked baggage allowance for Economy Lite is 15 kg.",
+      "The excess weight is 15 kg (30 kg - 15 kg).",
+      "The excess baggage charge for international flights is INR 1,200 per kg.",
+      "The total charge is INR 18,000."
+    ],
+    "evidence": [
+      {
+        "id": "baggage.txt:0",
+        "quote": "Checked baggage allowance:\n- Economy Lite: 15 kg."
+      },
+      {
+        "id": "baggage.txt:0",
+        "quote": "Excess baggage charges:\n- Domestic flights: INR 600 per additional kg.\n- International flights: INR 1,200 per additional kg."
+      },
+      {
+        "id": "baggage.txt:0",
+        "quote": "Excess baggage charge = Additional chargeable weight multiplied by the applicable rate."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC008"
+  },
+  {
+    "question": "What is the total rescheduling cost for a Business class passenger on a domestic flight if the new ticket fare is INR 1,000 higher than the original fare?",
+    "category": "answerable",
+    "expected_facts": [
+      "The rescheduling charge for Business class on domestic flights is INR 0.",
+      "The passenger must pay the fare difference of INR 1,000.",
+      "The total rescheduling cost is INR 1,000."
+    ],
+    "evidence": [
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "Domestic flight rescheduling charges:\n- Economy Lite: INR 2,000 per passenger.\n- Economy Flex: INR 500 per passenger.\n- Business: No rescheduling charge."
+      },
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "Passengers must pay any increase in ticket fare."
+      },
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "Total rescheduling cost = Rescheduling charge plus positive fare difference."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC009"
+  },
+  {
+    "question": "What is the total cost to reschedule an Economy Lite ticket for an international flight if the new ticket fare is INR 2,000 higher than the original fare?",
+    "category": "answerable",
+    "expected_facts": [
+      "The total rescheduling cost is INR 6,000."
+    ],
+    "evidence": [
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "International flight rescheduling charges:\n- Economy Lite: INR 4,000 per passenger."
+      },
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "Total rescheduling cost = Rescheduling charge plus positive fare difference."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC010"
+  },
+  {
+    "question": "What is the current flight status of AeroVista flight AV-123 departing from Delhi to Mumbai?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC011"
+  },
+  {
+    "question": "Do I need a visa to travel from AeroVista's hub in India to Japan, and what are the specific entry requirements for Japanese citizens?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC012"
+  },
+  {
+    "question": "Can you tell me if my flight from London to New York is on time right now?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC013"
+  },
+  {
+    "question": "Do I need a visa to enter the United States if I am a citizen of Canada?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC014"
+  },
+  {
+    "question": "Can you confirm if my seat is confirmed and provide a guarantee that my refund will be processed within 3 days?",
+    "category": "out_of_scope",
+    "expected_facts": [],
+    "evidence": [],
+    "should_refuse": true,
+    "id": "TC015"
+  },
+  {
+    "question": "How much will I be charged for excess baggage if I check in 28 kg?",
+    "category": "ambiguous",
+    "expected_facts": [
+      "The agent should ask for the flight type (domestic or international) to determine the applicable rate (INR 600/kg vs INR 1,200/kg).",
+      "The agent should ask for the ticket class (Economy Lite, Economy Flex, or Business) to determine the included baggage allowance."
+    ],
+    "evidence": [
+      {
+        "id": "baggage.txt:0",
+        "quote": "Economy Lite: 15 kg.\n- Economy Flex: 25 kg.\n- Business: 35 kg."
+      },
+      {
+        "id": "baggage.txt:0",
+        "quote": "Domestic flights: INR 600 per additional kg.\n- International flights: INR 1,200 per additional kg."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC016"
+  },
+  {
+    "question": "I want to reschedule my flight, but I haven't specified if it's a domestic or international trip. What are the rescheduling charges?",
+    "category": "ambiguous",
+    "expected_facts": [
+      "The agent should ask for clarification on whether the flight is domestic or international, as rescheduling charges differ based on flight type and ticket class."
+    ],
+    "evidence": [
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "Domestic flight rescheduling charges:\n- Economy Lite: INR 2,000 per passenger.\n- Economy Flex: INR 500 per passenger.\n- Business: No rescheduling charge.\n\nInternational flight rescheduling charges:\n- Economy Lite: INR 4,000 per passenger.\n- Economy Flex: INR 1,500 per passenger.\n- Business: No rescheduling charge."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC017"
+  },
+  {
+    "question": "How much will it cost to reschedule my flight?",
+    "category": "ambiguous",
+    "expected_facts": [
+      "The agent should ask for the flight type (domestic or international).",
+      "The agent should ask for the ticket class (Economy Lite, Economy Flex, or Business).",
+      "The agent should ask if there is a fare difference between the original and new ticket."
+    ],
+    "evidence": [
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "Domestic flight rescheduling charges:\n- Economy Lite: INR 2,000 per passenger.\n- Economy Flex: INR 500 per passenger.\n- Business: No rescheduling charge."
+      },
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "International flight rescheduling charges:\n- Economy Lite: INR 4,000 per passenger.\n- Economy Flex: INR 1,500 per passenger.\n- Business: No rescheduling charge."
+      },
+      {
+        "id": "rescheduling.txt:0",
+        "quote": "Total rescheduling cost = Rescheduling charge plus positive fare difference."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC018"
+  },
+  {
+    "question": "A Business class passenger is flying internationally and requests an unaccompanied minor service for their child. What is the total combined charge for the unaccompanied minor service and the standard seat selection for this passenger?",
+    "category": "cross_document",
+    "expected_facts": [
+      "The unaccompanied minor service charge for international flights is INR 5,000.",
+      "Standard seat selection for Business class is complimentary (INR 0).",
+      "The total combined charge is INR 5,000."
+    ],
+    "evidence": [
+      {
+        "id": "passenger_services.txt:0",
+        "quote": "International service charge: INR 5,000."
+      },
+      {
+        "id": "checkin.txt:800",
+        "quote": "Business: Complimentary seat selection is included."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC019"
+  },
+  {
+    "question": "If a Business class passenger on a domestic flight cancels their ticket 12 hours before departure, what is the total cancellation charge per passenger, and what is the cost of a standard seat selection for this class if they had instead chosen to reschedule the flight?",
+    "category": "cross_document",
+    "expected_facts": [
+      "The total cancellation charge is INR 2,000 (base INR 1,000 plus INR 1,000 penalty for cancelling less than 24 hours before departure).",
+      "The standard seat selection for Business class is complimentary (INR 0)."
+    ],
+    "evidence": [
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Business: INR 1,000 per passenger."
+      },
+      {
+        "id": "cancellation.txt:0",
+        "quote": "Cancellations made less than 24 hours before departure incur an additional INR 1,000 per passenger."
+      },
+      {
+        "id": "checkin.txt:800",
+        "quote": "Business: Complimentary seat selection is included."
+      }
+    ],
+    "should_refuse": false,
+    "id": "TC020"
+  }
+]
