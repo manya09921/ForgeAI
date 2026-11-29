@@ -1,4 +1,4 @@
-﻿# ForgeAI â€” Autonomous AI Agent Factory
+﻿# ForgeAI - Autonomous AI Agent Factory
 
 ForgeAI transforms a natural-language project brief and a collection of source documents into a configurable, grounded, tested and self-optimizing question-answering agent.
 
